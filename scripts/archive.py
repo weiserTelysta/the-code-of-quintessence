@@ -6,8 +6,10 @@ from collections import Counter, defaultdict
 from hashlib import file_digest, sha256
 from html import escape
 import json
+from os import link
 from pathlib import Path, PurePosixPath
-from shutil import copyfile
+from shutil import copyfile, copyfileobj
+from tempfile import NamedTemporaryFile
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
@@ -50,11 +52,17 @@ def ingest(source):
             if digest(stored) != digest(incoming):
                 raise ValueError(f"Stored original differs: {name}")
             continue
-        with stored.open("xb") as destination, incoming.open("rb") as handle:
-            from shutil import copyfileobj
+        with NamedTemporaryFile(dir=originals) as destination, incoming.open("rb") as handle:
             copyfileobj(handle, destination)
-        if digest(stored) != digest(incoming):
-            raise ValueError(f"Copy failed fixity check: {name}")
+            destination.flush()
+            staged = Path(destination.name)
+            if digest(staged) != digest(incoming):
+                raise ValueError(f"Copy failed fixity check: {name}")
+            try:
+                link(staged, stored)
+            except FileExistsError:
+                if digest(stored) != digest(staged):
+                    raise ValueError(f"Stored original differs: {name}") from None
 
 
 def extract(package, volume, title, name, path):
@@ -105,8 +113,14 @@ def extract(package, volume, title, name, path):
                     else:
                         failures["unresolvedImageReferences"] += 1
                 for textbox in child.iter(W + "txbxContent"):
-                    for paragraph in textbox.iter(W + "p"):
-                        result.extend(inline(paragraph, block, collect))
+                    for i, paragraph in enumerate(textbox.iter(W + "p")):
+                        if i:
+                            result.append({"text": "\n"})
+                        offset = sum(len(item.get("text", "")) for item in result)
+                        for item in inline(paragraph, block, collect):
+                            if "marker" in item:
+                                item["offset"] += offset
+                            result.append(item)
                 if not image_refs:
                     failures["drawingsWithoutImageReference"] += 1
             elif tag in (W + "commentRangeStart", W + "commentRangeEnd", W + "commentReference"):
