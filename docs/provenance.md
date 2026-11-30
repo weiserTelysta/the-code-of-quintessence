@@ -27,4 +27,4 @@
 
 ## Telysta 展示插画
 
-站主于 2026-11-30 提供「星霞海」PNG，495 × 743 像素，1,474,335 字节，SHA-256 为 `cd860028b84ce3f6696d62348f4841e5abdefd1ff633974e60b2e443bd16c579`。它是 Telysta 为集合选择的展示图。原图留于本地 `originals/星霞海.png`，可与四卷 DOCX 分开备份。
+站主于 2026-11-30 提供「星霞海」PNG，495 × 743 像素，1,474,335 字节，SHA-256 为 `cd860028b84ce3f6696d62348f4841e5abdefd1ff633974e60b2e443bd16c579`。它用于 Telysta Resources 索引的集合卡片。原图留于本地 `originals/星霞海.png`，可与四卷 DOCX 分开备份。
