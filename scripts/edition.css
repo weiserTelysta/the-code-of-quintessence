@@ -1,0 +1,27 @@
+:root { color-scheme: dark; font: 17px/1.85 system-ui, sans-serif; background: #10131a; color: #e6e8ee }
+body { margin: 0 auto; padding: 1rem; max-width: 1360px }
+header { border-bottom: 1px solid #373540; padding-block: .75rem 1rem; margin-bottom: 1.5rem }
+a { color: #d1c8ec; text-underline-offset: .24em }
+.layout { display: grid; grid-template-columns: minmax(10rem, 1fr) minmax(0, 45rem) minmax(0, 1fr); gap: clamp(1rem, 3vw, 3rem) }
+nav, aside { align-self: start; position: sticky; top: 1rem; max-height: calc(100dvh - 2rem); overflow: auto; font-size: .88rem }
+nav ol { list-style: none; padding: 0; margin-block: .5rem }
+nav li { margin-bottom: .32rem; overflow-wrap: anywhere }
+nav .level-2 { padding-inline-start: .85rem }
+nav .level-3 { padding-inline-start: 1.7rem }
+nav a[aria-current="page"] { font-weight: 700 }
+nav:empty { display: none }
+main { grid-column: 2; min-width: 0 }
+h1, h2, h3, h4 { line-height: 1.35 }
+main p, aside p { white-space: pre-wrap; overflow-wrap: anywhere }
+img { max-width: 100%; height: auto; display: block; margin-block: 1rem }
+.table { overflow-x: auto }
+td { border: 1px solid #373540; padding: .35rem .65rem }
+.edition, small { color: #b4acbf }
+:target { background: #252134 }
+aside section { padding-block: .5rem; border-bottom: 1px solid #373540 }
+@media (max-width: 860px) {
+  .layout { display: flex; flex-direction: column }
+  main, nav, aside { width: 100% }
+  nav, aside { position: static; max-height: 14rem }
+  aside:has(details[open]) { max-height: none }
+}

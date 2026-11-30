@@ -1,0 +1,62 @@
+[
+  {
+    "volume": "1",
+    "title": "第一卷",
+    "filename": "元素法典——Novel AI 元素魔法全收录.docx",
+    "bytes": 93338804,
+    "sha256": "44af5636825e7d7c443a35db4e046835e1161782d6a68eaa7fa2589960b4fe15",
+    "edition": "20221120",
+    "bodyBlocks": 737,
+    "headings": 62,
+    "mediaMembers": 63,
+    "comments": 58,
+    "stats": {
+      "drawingsWithoutImageReference": 176
+    }
+  },
+  {
+    "volume": "1-5",
+    "title": "第一点五卷",
+    "filename": "元素法典第一点五卷——Novel AI 元素魔法全收录.docx",
+    "bytes": 19564925,
+    "sha256": "0d0f97f87a85d95b148feeb7b8b7c919c0c5ba9fb5fbd5c960a9a6cc733b2b9e",
+    "edition": "20221120",
+    "bodyBlocks": 469,
+    "headings": 28,
+    "mediaMembers": 24,
+    "comments": 34,
+    "stats": {
+      "drawingsWithoutImageReference": 72
+    }
+  },
+  {
+    "volume": "2",
+    "title": "第二卷",
+    "filename": "元素法典 第二卷——Novel AI 元素魔法全收录.docx",
+    "bytes": 77156972,
+    "sha256": "f94819a5fccd8e4522416be18a1dde21974bae79ef26320a0057ee288e5e258a",
+    "edition": "20221120",
+    "bodyBlocks": 1142,
+    "headings": 75,
+    "mediaMembers": 80,
+    "comments": 0,
+    "stats": {
+      "drawingsWithoutImageReference": 204
+    }
+  },
+  {
+    "volume": "2-5",
+    "title": "第二点五卷",
+    "filename": "元素法典 第二点五卷——Novel AI 元素魔法全收录.docx",
+    "bytes": 46233309,
+    "sha256": "e40f2dcdbb018711cbe930157ccaaa42d5754225d5b9b003faae881e94208d16",
+    "edition": "20221120",
+    "bodyBlocks": 848,
+    "headings": 48,
+    "mediaMembers": 47,
+    "comments": 0,
+    "stats": {
+      "drawingsWithoutImageReference": 138
+    }
+  }
+]
