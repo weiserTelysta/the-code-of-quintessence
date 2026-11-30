@@ -7,6 +7,7 @@ from hashlib import file_digest, sha256
 from html import escape
 import json
 from os import link
+import re
 from pathlib import Path, PurePosixPath
 from shutil import copyfile, copyfileobj
 from tempfile import NamedTemporaryFile
@@ -171,7 +172,7 @@ def extract(package, volume, title, name, path):
         record = {"id": block, "type": "paragraph", "text": text, "spans": spans}
         if level and level <= 6 and text.strip():
             record.update(type="heading", level=level)
-        if collect and text.lstrip().startswith(("编者注：", "编者注:")):
+        if collect and re.match(r"^\s*编者注\s*[0-9]*\s*[:：]", text):
             record["editorNote"] = True
         return record
 
