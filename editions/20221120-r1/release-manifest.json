@@ -1,0 +1,26 @@
+[
+  {
+    "volume": "1",
+    "originalDownload": "quintessence-1.docx",
+    "edition": "volume-1.json",
+    "sha256": "bacfb5a4bf015aa55cae904c098b12d27960669eaba524d70d121df7de86b681"
+  },
+  {
+    "volume": "1-5",
+    "originalDownload": "quintessence-1-5.docx",
+    "edition": "volume-1-5.json",
+    "sha256": "80df87f3882a80d4242b4969cbd31f7e93042e63bf763037c65ef537aeb28183"
+  },
+  {
+    "volume": "2",
+    "originalDownload": "quintessence-2.docx",
+    "edition": "volume-2.json",
+    "sha256": "8ca06890f3e16896b911700a9f2f8bf20d7487c2c44a014daa38068fd76aa89e"
+  },
+  {
+    "volume": "2-5",
+    "originalDownload": "quintessence-2-5.docx",
+    "edition": "volume-2-5.json",
+    "sha256": "12cfd46304a9a138851fead49b87bf99fe17d121f74164e9e807e3129e59a8ba"
+  }
+]

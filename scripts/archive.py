@@ -218,7 +218,7 @@ def layout(title, content, navigation="", notes=""):
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <meta name="robots" content="noindex,nofollow"><title>{escape(title)}</title>
 <link rel="stylesheet" href="edition.css"></head>
-<body><header><a href="index.html">元素法典 · 本地转录</a></header>
+<body><header><a href="index.html">元素法典 · 中文转录</a></header>
 <div class="layout"><nav aria-label="卷目与章节">{navigation}</nav>
 <main><h1>{escape(title)}</h1>{content}</main>{notes}</div></body></html>
 """
@@ -297,7 +297,16 @@ def volume_notes(comments, blocks):
     return '<aside aria-label="原件批注">' + notes + "</aside>" if notes else ""
 
 
-def build(originals, out):
+def without_word_comments(block):
+    if "spans" in block:
+        block["spans"] = [span for span in block["spans"] if "marker" not in span]
+    for row in block.get("rows", []):
+        for cell in row:
+            for child in cell:
+                without_word_comments(child)
+
+
+def build(originals, out, *, include_word_comments=True):
     editions = []
     for volume, (title, filename) in VOLUMES.items():
         path = originals / filename
@@ -307,6 +316,10 @@ def build(originals, out):
             edition, media = extract(package, volume, title, filename, path)
         if edition["source"]["stats"].get("unresolvedImageReferences"):
             raise ValueError(f"Cannot resolve all inline images in {filename}")
+        if not include_word_comments:
+            edition["comments"] = []
+            for block in edition["blocks"]:
+                without_word_comments(block)
         editions.append((edition, media))
     out.mkdir(parents=True, exist_ok=True)
     (out / "media").mkdir(exist_ok=True)
@@ -321,7 +334,9 @@ def build(originals, out):
             source["title"], '<p class="edition">20221120 · 中文转录 · 段号与 DOCX 顺序对应</p>' + paragraphs,
             volume_nav(edition), volume_notes(edition["comments"], edition["blocks"])), encoding="utf-8")
     links = "".join(f'<li><a href="volume-{v}.html">{title}</a></li>' for v, (title, _) in VOLUMES.items())
-    (out / "index.html").write_text(layout("元素法典", "<p>四卷中文 DOCX 转录 · 本地校勘版</p><ul>" + links + "</ul>"), encoding="utf-8")
+    label = "本地校勘版" if include_word_comments else "公开阅读版"
+    attribution = "<p>四卷中文 DOCX 转录 · " + label + " · 底本署名：元素法典制作委员会</p>"
+    (out / "index.html").write_text(layout("元素法典", attribution + "<ul>" + links + "</ul>"), encoding="utf-8")
     copyfile(ROOT / "scripts/edition.css", out / "edition.css")
     return [edition["source"] for edition, _ in editions]
 

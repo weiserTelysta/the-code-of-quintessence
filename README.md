@@ -1,17 +1,21 @@
 # 元素法典 · The Code of Quintessence
 
-四份 2022 年的中文《元素法典》DOCX 本地档案。书中署名为**元素法典制作委员会**。本项目保存的是早期 NovelAI 图像生成社区的编辑、试验和投稿记录。书内所记的模型及提示词是当年的文献内容。
+四份 2022 年的中文《元素法典》DOCX 档案，底本署名**元素法典制作委员会**。文献保存了早期 NovelAI 图像生成社区的试验、编辑与投稿记录。书内记录的模型及提示词属于当时的使用环境。
 
-## 在 macOS、Linux 或 WSL 上打开
+## 阅读与下载
 
-需要 Git 和 Python 3.11 或更新版本。把四份 DOCX 用原文件名放入 `originals/`，或首次从一个目录接收副本。原件及生成内容均在 Git 排除名单内。以下命令在仓库根目录运行。
+在 [v2022.11.20-r1](https://github.com/weiserTelysta/the-code-of-quintessence/releases/tag/v2022.11.20-r1) 下载四份原始 DOCX，或下载 `quintessence-zh-cn.zip`，解压后打开其中的 `index.html`。阅读包包含四卷 HTML、可复用的 JSON 和原插图。中文在线版见 [Telysta 元素法典](https://telysta.com/resources/quintessence/)。
+
+- [原件清单与 SHA-256](docs/originals.json)
+- [来源、传播和授权记录](docs/provenance.md)
+- [转录、校勘、翻译和贡献方式](docs/editorial.md)
+
+## 重建与校勘
+
+仓库外的原件和生成文件位于 `originals/` 与 `local/`。需要 Python 3.11 或更新版本。可将发布资产里的 DOCX 依照 [原件清单](docs/originals.json) 改回中文文件名，放入一个目录，然后运行：
 
 ```sh
-python3 scripts/archive.py --source "/path/to/ysfd" --check
+python3 scripts/archive.py --source "/path/to/originals" --check
 ```
 
-打开 `local/index.html`，可逐卷阅读、用浏览器查找正文，或从目录定位段落。无需服务器、JavaScript 或网络。生成的 `volume-*.json` 保留有序的文本、图片、批注及段号。原件和生成目录仅供本地校勘。换机时使用加密备份另行传输原件，用同一条命令对照清单。「星霞海」PNG 是 Telysta 提供的展示插画，独立于四卷原件。见 [视觉来源](docs/provenance.md#telysta-展示插画)。
-
-- [来源、传播和授权状态](docs/provenance.md)
-- [原件清单与 SHA-256](docs/originals.json)
-- [转录、校勘、翻译和贡献方式](docs/editorial.md)
+`local/index.html` 对应本地校勘版，提供底本 Word 批注索引。通过组合卷号与段号可定位原文和补充记录。「星霞海」是 Telysta 的索引用图，独立于四卷原件。发布制品由 `python3 scripts/release.py /path/to/output` 重建，原件和阅读包按 `SHA256SUMS` 校验。

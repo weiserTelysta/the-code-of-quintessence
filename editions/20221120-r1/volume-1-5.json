@@ -1,0 +1,6540 @@
+{
+  "schema": 1,
+  "source": {
+    "volume": "1-5",
+    "title": "第一点五卷",
+    "filename": "元素法典第一点五卷——Novel AI 元素魔法全收录.docx",
+    "bytes": 19564925,
+    "sha256": "0d0f97f87a85d95b148feeb7b8b7c919c0c5ba9fb5fbd5c960a9a6cc733b2b9e",
+    "edition": "20221120",
+    "bodyBlocks": 469,
+    "headings": 28,
+    "mediaMembers": 24,
+    "comments": 34,
+    "editorNoteMarkers": 24,
+    "stats": {
+      "drawingsWithoutImageReference": 72
+    }
+  },
+  "blocks": [
+    {
+      "id": "p0001",
+      "type": "paragraph",
+      "text": "Presents by",
+      "spans": [
+        {
+          "text": "Presents by",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0002",
+      "type": "paragraph",
+      "text": "Chinese CoQ Production Committee",
+      "spans": [
+        {
+          "text": "Chinese CoQ ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "Production Committee",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0003",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0004",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0005",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0006",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0007",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0008",
+      "type": "paragraph",
+      "text": "元  素  法  典",
+      "spans": [
+        {
+          "text": "元  素  法  典",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0009",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0010",
+      "type": "paragraph",
+      "text": "The Code of Quintessence",
+      "spans": [
+        {
+          "text": "The Code of ",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": "Quintessence",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0011",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0012",
+      "type": "paragraph",
+      "text": "（第 壹 點 伍 卷）",
+      "spans": [
+        {
+          "text": "（第 壹 點 伍 卷）",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0013",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0014",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0015",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0016",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0017",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0018",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0019",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0020",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0021",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0022",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0023",
+      "type": "paragraph",
+      "text": "编纂 By ",
+      "spans": [
+        {
+          "text": "编纂 By ",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0024",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0025",
+      "type": "paragraph",
+      "text": "元  素  法  典  制  作  委  员  会",
+      "spans": [
+        {
+          "text": "元  素  法  典  制  作  委  员  会",
+          "marks": [
+            "bold",
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0026",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0027",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0028",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0029",
+      "type": "paragraph",
+      "text": "Ver. 20221120",
+      "spans": [
+        {
+          "text": "Ver. 20221120"
+        }
+      ]
+    },
+    {
+      "id": "p0030",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0031",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0032",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0033",
+      "type": "heading",
+      "text": "前言",
+      "spans": [
+        {
+          "text": "前言"
+        }
+      ],
+      "level": 1
+    },
+    {
+      "id": "p0034",
+      "type": "paragraph",
+      "text": "本书是继第一卷后的、继续对特定风格的魔法进行收录的法典。",
+      "spans": [
+        {
+          "text": "本书是继第一卷后的、继续对特定风格的魔法进行收录的法典。"
+        }
+      ]
+    },
+    {
+      "id": "p0035",
+      "type": "paragraph",
+      "text": "在第二卷推出之前，本卷将起承上启下的作用，衍生自 1.0 版本的内容，请期待第二卷！",
+      "spans": [
+        {
+          "text": "在第二卷推出之前，本"
+        },
+        {
+          "text": "卷"
+        },
+        {
+          "text": "将起承上启下的作用"
+        },
+        {
+          "text": "，衍生自"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "1.0"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "版本的内容，请期待第二卷！"
+        }
+      ]
+    },
+    {
+      "id": "p0036",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0037",
+      "type": "paragraph",
+      "text": "这是一本免费、开源的法典，欢迎向编纂者投稿记录自己的魔法。",
+      "spans": [
+        {
+          "text": "这是一本"
+        },
+        {
+          "text": "免费、开源",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": "的法典，欢迎向编纂者投稿记录自己的魔法。"
+        }
+      ]
+    },
+    {
+      "id": "p0038",
+      "type": "paragraph",
+      "text": "由于魔法数量过多且包含图片，请妥善利用好目录功能以快速寻找到心仪的魔法。",
+      "spans": [
+        {
+          "text": "由于魔法数量过多且包含图片，请妥善利用好"
+        },
+        {
+          "text": "目录",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": "功能以快速寻找到心仪的魔法。"
+        }
+      ]
+    },
+    {
+      "id": "p0039",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0040",
+      "type": "paragraph",
+      "text": "如果你在里面找到了非英文分隔号、像是错拼的单词、奇怪的回车甚至任何不像是科学能解释的东西——请不用担心，那都是咒语的一部分。",
+      "spans": [
+        {
+          "text": "如果你在里面找到了"
+        },
+        {
+          "text": "非英文分隔号",
+          "marks": [
+            "underline"
+          ]
+        },
+        {
+          "text": "、像是"
+        },
+        {
+          "text": "错拼的单词",
+          "marks": [
+            "underline"
+          ]
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "奇怪的回车",
+          "marks": [
+            "underline"
+          ]
+        },
+        {
+          "text": "甚至任何"
+        },
+        {
+          "text": "不像是科学能解释",
+          "marks": [
+            "underline"
+          ]
+        },
+        {
+          "text": "的东西——请不用担心，那都是"
+        },
+        {
+          "text": "咒语的一部分",
+          "marks": [
+            "bold",
+            "italic"
+          ]
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "p0041",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0042",
+      "type": "paragraph",
+      "text": "如果你在寻找关于 Novel AI 的新手教程或 tag 解析，请左转：",
+      "spans": [
+        {
+          "text": "如果你在寻找关于 Novel AI 的新手教程或"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "tag"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "解析，请左转："
+        }
+      ]
+    },
+    {
+      "id": "p0043",
+      "type": "paragraph",
+      "text": "元素同典：确实不完全科学的魔导书",
+      "spans": [
+        {
+          "text": "元素同典：确实不完全科学的魔导书"
+        }
+      ]
+    },
+    {
+      "id": "p0044",
+      "type": "paragraph",
+      "text": "或前往 Novel AI 贴吧官方 QQ 答疑群/技术交流群。",
+      "spans": [
+        {
+          "text": "或前往",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": " Novel AI ",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": "贴吧官方",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": " ",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": "QQ",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": " ",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": "答疑群/技术交流群。",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0045",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0046",
+      "type": "paragraph",
+      "text": "本文中所有资料均可被自由引用。",
+      "spans": [
+        {
+          "text": "本文中所有资料均可被自由引用。",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0047",
+      "type": "paragraph",
+      "text": "最终解释权归 元素法典制作委员会 所有。",
+      "spans": [
+        {
+          "text": "最终解释权归 元素法典制作委员会 所有。",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0048",
+      "type": "paragraph",
+      "text": "特别鸣谢：元素法典群、百度贴吧 Novel AI 吧全体成员及管理组",
+      "spans": [
+        {
+          "text": "特别鸣谢：元素法典群、百度贴吧",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": " ",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "text": "Novel AI 吧全体成员及管理组",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0049",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0050",
+      "type": "paragraph",
+      "text": "署名——仅致敬署名者为让这幅图成为现实所体现出的探索精神与热情。他们所付出的努力将为后人带来无法代替的影响。",
+      "spans": [
+        {
+          "text": "署名——仅致敬署名者为让这幅图成为现实所体现出的探索精神与热情。他们所付出的努力将为后人带来无法代替的影响。",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0051",
+      "type": "paragraph",
+      "text": "对于生产出的图像，我们基于互联网精神与实际，将不保留任何权利。",
+      "spans": [
+        {
+          "text": "对于生产出的图像，我们基于互联网精神与实际，将不保留任何权利。",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0052",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0053",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0054",
+      "type": "paragraph",
+      "text": "相关链接：《元素同典：确实不完全科学的魔导书》元素同典：确实不完全科学的魔导书",
+      "spans": [
+        {
+          "text": "相关链接：《",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "元素同典：确实不完全科学的魔导书",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "》",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "元素同典：确实不完全科学的魔导书"
+        }
+      ]
+    },
+    {
+      "id": "p0055",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0056",
+      "type": "paragraph",
+      "text": "相关链接：《元素法典》第一卷元素法典第一卷",
+      "spans": [
+        {
+          "text": "相关链接：《元素法典》第一卷",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "元素法典第一卷"
+        }
+      ]
+    },
+    {
+      "id": "p0057",
+      "type": "paragraph",
+      "text": "相关链接：《元素法典》第贰卷元素法典第贰卷",
+      "spans": [
+        {
+          "text": "相关链接：《元素法典》第贰卷",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "元素法典第贰卷"
+        }
+      ]
+    },
+    {
+      "id": "p0058",
+      "type": "paragraph",
+      "text": "相关链接：《元素法典》第二点五卷元素法典第贰卷——Novel AI 元素魔法全收录",
+      "spans": [
+        {
+          "text": "相关链接：《元素法典》第二点五卷",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "元素法典第贰卷——Novel AI 元素魔法全收录",
+          "marks": [
+            "underline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0059",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0060",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0061",
+      "type": "paragraph",
+      "text": "相关链接：NovelAI 信息并联计划",
+      "spans": [
+        {
+          "text": "相关链接：NovelAI 信息并联计划",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0062",
+      "type": "paragraph",
+      "text": "NovelAI信息并联计划",
+      "spans": [
+        {
+          "text": "NovelAI信息并联计划"
+        }
+      ]
+    },
+    {
+      "id": "p0063",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0064",
+      "type": "paragraph",
+      "text": "相关链接：元素法典制作委员会官方Bilibili主页",
+      "spans": [
+        {
+          "text": "相关链接：元素法典制作委员会官方Bilibili主页",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0065",
+      "type": "paragraph",
+      "text": "元素法典制作委员会",
+      "spans": [
+        {
+          "text": "元素法典制作委员会"
+        }
+      ]
+    },
+    {
+      "id": "p0066",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0067",
+      "type": "paragraph",
+      "text": "元素法典交流群：681152172",
+      "spans": [
+        {
+          "text": "元素法典交流群：681152172",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0068",
+      "type": "paragraph",
+      "text": "另：欢迎加入 Novel AI 贴吧官方 QQ 群交流",
+      "spans": [
+        {
+          "text": "另：欢迎加入 N",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "ovel ",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "AI 贴吧官方",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": " ",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "QQ",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": " ",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        },
+        {
+          "text": "群交流",
+          "marks": [
+            "bold",
+            "underline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0069",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0070",
+      "type": "paragraph",
+      "text": "再次感谢所有参与",
+      "spans": [
+        {
+          "text": "再次感谢所有参与",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0071",
+      "type": "paragraph",
+      "text": "编纂和投稿魔法的魔法使们",
+      "spans": [
+        {
+          "text": "编纂和投稿魔法的魔法使们",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0072",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0073",
+      "type": "paragraph",
+      "text": "\n",
+      "spans": [
+        {
+          "text": "\n"
+        }
+      ]
+    },
+    {
+      "id": "p0074",
+      "type": "heading",
+      "text": "元素魔法目录 - 续",
+      "spans": [
+        {
+          "text": "元素魔法目录 - 续"
+        }
+      ],
+      "level": 1
+    },
+    {
+      "id": "p0075",
+      "type": "heading",
+      "text": " 万  物  熔  炉 ",
+      "spans": [
+        {
+          "text": " 万  物"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": " 熔  炉 "
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0076",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "bb11248b192d567250c0ea3b8b7e9b3bb714dd84c9b3fcda97f91f2d64a6fade.png",
+          "alt": "descript",
+          "part": "word/media/image1.png"
+        }
+      ]
+    },
+    {
+      "id": "p0077",
+      "type": "paragraph",
+      "text": "作者：antwominy（QQ 863081130）",
+      "spans": [
+        {
+          "text": "作者："
+        },
+        {
+          "text": "antwominy"
+        },
+        {
+          "text": "（QQ "
+        },
+        {
+          "text": "863081130"
+        },
+        {
+          "text": "）"
+        }
+      ]
+    },
+    {
+      "id": "p0078",
+      "type": "paragraph",
+      "text": "“阴阳者，数之可十，离之可百，散之可千，推之可万，万之大不可胜数也，然其要一也。此为万物熔炉。”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "阴阳者，数之可十，离之可百，散之可千，推之可万，万之大不可胜数也，然其要一也。此为万物熔炉。”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0079",
+      "type": "paragraph",
+      "text": "注：此魔法原为阴阳法，但其可以几乎与所有其他魔法融合且效果良好，达成万物归一效果，故称其为万物熔炉。此外，可以将TAG中的black和white换为其他任意两种元素组合，以达成新的效果。",
+      "spans": [
+        {
+          "text": "注：此魔法原为阴阳法，但其可以几乎与所有其他魔法融合且效果良好，达成万物归一效果，故称其为万物熔炉。此外，可以将TAG中的black和white换为其他任意两种元素组合，以达成新的效果。",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0080",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0081",
+      "type": "paragraph",
+      "text": "masterpiece, (best quality), Amazing, beautiful detailed eyes,((((1girl)))), finely detailed, Depth of field, extremely detailed CG unity 8k wallpaper,(((((full body))))),(((cute animal face))), (((a girl wears Clothes Black and white Taoist robes)))，((Extremely gorgeous magic style))，((((gold and silver lace)))),(((flowing lace))),(((flowing ((black)) and white background)))，(((((gorgeous detailed eyes))))),(((((((gorgeous detail face))))))),((floating hair)),(((Pick and dye black hair in white hair))),(((flowing transparent black))),(((flowing transparent white))),(((((ink))))),((((small breast)))),(((extremely detailed gorgeous tiara))),(((black and white hair))),((black hair stick)),((white hair ornament)),((gold gorgeous necklace)),((flowing hair))，(((The picture fills the canvas))),((The character is in the center of the frame)),(((flowing))),((bright pupils)),((((melt)))),(((((black and white melt)))))",
+      "spans": [
+        {
+          "text": "masterpiece, (best quality), Amazing, beautiful detailed eyes,((((1girl)))), finely detailed, Depth of field, extremely detailed CG unity 8k wallpaper,(((((full body))))),(((cute animal face))), (((a girl wears Clothes Black and white Taoist robes)))，((Extremely gorgeous magic style))，((((gold and silver lace)))),(((flowing lace))),(((flowing ((black)) and white background)))，(((((gorgeous detailed eyes))))),(((((((gorgeous detail face))))))),((floating hair)),(((Pick and dye black hair in white hair))),(((flowing transparent black))),(((flowing transparent white))),(((((ink))))),((((small breast)))),(((extremely detailed gorgeous tiara))),(((black and white hair))),((black hair stick)),((white hair ornament)),((gold gorgeous necklace)),((flowing hair))，(((The picture fills the canvas))),((The character is in the center of the frame)),(((flowing))),((bright pupils)),((((melt)))),(((((black and white melt)))))"
+        }
+      ]
+    },
+    {
+      "id": "p0082",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0083",
+      "type": "paragraph",
+      "text": "(((ugly))),(((duplicate))),((morbid)),((mutilated)),(((tranny))),mutated hands,(((poorly drawn hands))),blurry,((bad anatomy)),(((bad proportions))),extra limbs, cloned face,(((disfigured))),(((more than 2 nipples))),((((missing arms)))),(((extra legs))),mutated hands,(((((fused fingers))))),(((((too many fingers))))),(((unclear eyes))),lowers, bad anatomy, bad hands,text,error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality,jpeg artifacts, signature, watermark, username, blurry, bad feet, text font ui,malformed hands, long neck, missing limb,(mutated hand and finger: 1.5),(long body: 1.3),(mutation poorly drawn: 1.2), disfigured, malformed mutated, multiple breasts, futa, yaoi",
+      "spans": [
+        {
+          "text": "(((ugly))),(((duplicate))),((morbid)),((mutilated)),(((tranny))),mutated hands,(((poorly drawn hands))),blurry,((bad anatomy)),(((bad proportions))),extra limbs, cloned face,(((disfigured))),(((more than 2 nipples))),((((missing arms)))),(((extra legs))),mutated hands,(((((fused fingers))))),(((((too many fingers))))),(((unclear eyes))),lowers, bad anatomy, bad hands,text,error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality,jpeg artifacts, signature, watermark, username, blurry, bad feet, text font ui,malformed hands, long neck, missing limb,(mutated hand and finger: 1.5),(long body: 1.3),(mutation poorly drawn: 1.2), disfigured, malformed mutated, multiple breasts, futa, yaoi"
+        }
+      ]
+    },
+    {
+      "id": "p0084",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0085",
+      "type": "paragraph",
+      "text": "Steps: 39, Sampler: Euler, CFG scale: 7",
+      "spans": [
+        {
+          "text": "Steps: 39, Sampler: Euler, CFG scale: 7"
+        }
+      ]
+    },
+    {
+      "id": "p0086",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0087",
+      "type": "paragraph",
+      "text": "“神。”（匿名批注）",
+      "spans": [
+        {
+          "text": "“神。”（匿名批注）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0088",
+      "type": "paragraph",
+      "text": "“姐姐踩我！”（孤辰Null）",
+      "spans": [
+        {
+          "text": "“姐姐踩我！”（孤辰Null）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0089",
+      "type": "paragraph",
+      "text": "“？”（麦子）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "？",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0090",
+      "type": "paragraph",
+      "text": "“？”（antwominy）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "？",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0091",
+      "type": "paragraph",
+      "text": "“？”（老年痴呆的疾风法师）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "？",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "老年痴呆的疾风法师",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0092",
+      "type": "paragraph",
+      "text": "“？”（板）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "？",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（板）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0093",
+      "type": "paragraph",
+      "text": "“？”（半夏）",
+      "spans": [
+        {
+          "text": "“？”（半夏）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0094",
+      "type": "paragraph",
+      "text": "“道可道，非常道，名可名，非常名。”（某驾校校长）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "道可道，非常道，名可名，非常名。",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（某驾校校长）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0095",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0096",
+      "type": "heading",
+      "text": "暗鸦法",
+      "spans": [
+        {
+          "text": "暗鸦法",
+          "marks": [
+            "bold"
+          ]
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0097",
+      "type": "paragraph",
+      "text": " ",
+      "spans": [
+        {
+          "image": "499be7fdd52cce7d2b5c1d0cb67c3270ecda8ab2dec7974bcfc19a3b2fbfbcef.png",
+          "alt": "descript",
+          "part": "word/media/image2.png"
+        },
+        {
+          "text": " "
+        }
+      ]
+    },
+    {
+      "id": "p0098",
+      "type": "paragraph",
+      "text": "作者：JMikuer♚楠",
+      "spans": [
+        {
+          "text": "作者：JMikuer♚楠"
+        }
+      ]
+    },
+    {
+      "id": "p0099",
+      "type": "paragraph",
+      "text": "“ 'Vinctorus aut Mortis!' (胜利或死亡)       ——第十九军团 ”",
+      "spans": [
+        {
+          "text": "“ ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "'",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "Vinctorus aut Mortis!",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "' ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "(胜利或死亡)       ——第十九军团",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " ”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0100",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0101",
+      "type": "paragraph",
+      "text": "(((masterpiece))),best quality, extremely detailed CG unity 8k, illustration, contour deepening beautiful detailed glow,(beautiful detailed eyes), (1 girl:1.1), ((Bana)), large top sleeves, Floating black ashes, Beautiful and detailed black, red moon, ((The black clouds)), (black Wings) , a black cloudy sky, burning, black dress, (beautiful detailed eyes), black expressionless, beautiful detailed white gloves, (crow), bat, (floating black cloud:1.5),white and black hair, disheveled hair, long bangs, hairs between eyes, black knee-highs, black ribbon, white bowties, midriff,{{{half closed eyes}}},((Black fog)), Red eyes, (black smoke), complex pattern, ((Black feathers floating in the air)), (((arms behind back)))",
+      "spans": [
+        {
+          "text": "(((masterpiece))),best quality, extremely detailed CG unity 8k, illustration, contour deepening beautiful detailed glow,(beautiful detailed eyes), (1 girl:1.1), (("
+        },
+        {
+          "text": "Bana"
+        },
+        {
+          "text": ")), large top sleeves, Floating black ashes, Beautiful and detailed black, red moon, ((The black clouds)), (black Wings) , a black cloudy sky,"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "burning, black dress, (beautiful detailed eyes), black expressionless, beautiful detailed white gloves, (crow), bat, (floating black cloud:1.5),white and black hair, disheveled hair, long bangs, hairs between eyes, black knee-highs, black ribbon, white bowties, midriff,{{{half closed eyes}}},((Black fog)), Red eyes, (black smoke), complex pattern, ((Black feathers floating in the air)), (((arms behind back)))"
+        }
+      ]
+    },
+    {
+      "id": "p0102",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0103",
+      "type": "paragraph",
+      "text": "(((ugly))),(((duplicate))),((morbid)),((mutilated)),(((tranny))),mutated hands,(((poorly drawn hands))),blurry,((bad anatomy)),(((bad proportions))),extra limbs, cloned face,(((disfigured))),(((more than 2 nipples))),((((missing arms)))),(((extra legs))),mutated hands,(((((fused fingers))))),(((((too many fingers))))),(((unclear eyes))),lowers, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, bad feet, text font ui, malformed hands, long neck, missing limb,(mutated hand and finger: 1.5),(long body: 1.3),(mutation poorly drawn: 1.2),disfigured, malformed mutated, multiple breasts, futa, yaoi, extra limbs, (bad anatomy), gross proportions, (malformed limbs), ((missing arms)), ((missing legs)), (((extra arms))), (((extra legs))), mutated hands, (fused fingers), (too many fingers), (((long neck))), missing fingers, extra digit, fewer digits, bad feet",
+      "spans": [
+        {
+          "text": "(((ugly))),(((duplicate))),((morbid)),((mutilated)),(((tranny))),mutated hands,(((poorly drawn hands))),blurry,((bad anatomy)),(((bad proportions))),extra limbs, cloned face,(((disfigured))),(((more than 2 nipples))),((((missing arms)))),(((extra legs))),mutated hands,(((((fused fingers))))),(((((too many fingers))))),(((unclear eyes))),lowers, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, bad feet, text font ui, malformed hands, long neck, missing limb,(mutated hand and finger: 1.5),(long body: 1.3),(mutation poorly drawn: 1.2),disfigured, malformed mutated, multiple breasts, futa, yaoi, extra limbs, (bad anatomy), gross proportions, (malformed limbs), ((missing arms)), ((missing legs)), (((extra arms))), (((extra legs))), mutated hands, (fused fingers), (too many fingers), (((long neck))), missing fingers, extra digit, fewer digits, bad feet"
+        }
+      ]
+    },
+    {
+      "id": "p0104",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0105",
+      "type": "paragraph",
+      "text": "Steps: 50, Sampler: Euler a, CFG scale: 4.5, Size: 1024x768, Model hash: e6e8e1fc, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Steps: 50, Sampler: Euler a, CFG scale: 4.5, Size: 1024x768, Model hash: e6e8e1fc, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0106",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0107",
+      "type": "paragraph",
+      "text": "“这个好酷！”（麦子）",
+      "spans": [
+        {
+          "text": "“这个好酷！”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0108",
+      "type": "paragraph",
+      "text": "“三千世界鸦杀尽！”（某驾校校长）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "三千世界鸦杀尽！",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（某驾校校长）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0109",
+      "type": "paragraph",
+      "text": "“鉴定为锤佬。”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "鉴定为锤佬",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "。",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "今宵鳩鳴",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0110",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0111",
+      "type": "heading",
+      "text": "花火法基础",
+      "spans": [
+        {
+          "text": "花火法基础"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0112",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "28e04f28f4c7a045280cb99f398eaf243a7c72d2487f0113d9ff902676baf1dd.png",
+          "alt": "descript",
+          "part": "word/media/image3.png"
+        }
+      ]
+    },
+    {
+      "id": "p0113",
+      "type": "paragraph",
+      "text": "作者：Phoebe（QQ 3101516445 ）",
+      "spans": [
+        {
+          "text": "作者：Phoebe（QQ 3101516445 ）"
+        }
+      ]
+    },
+    {
+      "id": "p0114",
+      "type": "paragraph",
+      "text": "“花了好久时间终于改进好了。”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "花了好久时间终于改进好了。”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0115",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0116",
+      "type": "paragraph",
+      "text": "((extremely detailed CG unity 8k wallpaper)),(masterpiece), (best quality), (ultra-detailed), (best illustration),(best shadow), (an extremely delicate and beautiful), ((((1girl)))), dynamic angle, floating, finely detail, (bloom), (shine), glinting stars, ((((best detailed fireworks)))), ((((depth of field)))), (((hanabi))), Beautiful detailed girl, (((backlight))), extremely delicate and beautiful girls, ((summer long skirt)), (((solo))), best detailed hair, ((beautiful detailed water)), night sky, (((small breast))), beautiful detailed sky, beautiful detailed eyes, (((arms behind back))), long hair, (((dynamic angle))), long skirt",
+      "spans": [
+        {
+          "text": "((extremely detailed CG unity 8k wallpaper)),(masterpiece), (best quality), (ultra-detailed), (best illustration),(best shadow), (an extremely delicate and beautiful), ((((1girl)))), dynamic angle, floating, finely detail, (bloom), (shine), glinting stars, ((((best detailed fireworks)))), ((((depth of field)))), (((hanabi))), Beautiful detailed girl, (((backlight))), extremely delicate and beautiful girls, ((summer long skirt)), (((solo))), best detailed hair, ((beautiful detailed water)), night sky, (((small breast))), beautiful detailed sky, beautiful detailed eyes, (((arms behind back))), long hair, (((dynamic angle))), long skirt"
+        }
+      ]
+    },
+    {
+      "id": "p0117",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0118",
+      "type": "paragraph",
+      "text": "Inverted mountain, low-quality, flowers, grass, distorted mountain, distorted light, low-quality light, low-quality mountain, low-quality illustration, low-quality background, nsfw, polar lowres,bad anatomy,bad hands,bad body,bad proportions,gross proportions,text, error, missing fingers,missing arms, missing legs, extra digit",
+      "spans": [
+        {
+          "text": "Inverted mountain, low-quality, flowers, grass, distorted mountain, distorted light, low-quality light, low-quality mountain, low-quality illustration, low-quality background, nsfw, polar lowres,bad anatomy,bad hands,bad body,bad proportions,gross proportions,text, error, missing fingers,missing arms, missing legs, extra digit"
+        }
+      ]
+    },
+    {
+      "id": "p0119",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0120",
+      "type": "paragraph",
+      "text": "Steps: 50, Sampler: Euler a, CFG scale: 5.5, Size: 1024x768, Model hash: e6e8e1fc, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Steps: 50, Sampler: Euler a, CFG scale: 5.5, Size: 1024x768, Model hash: e6e8e1fc, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0121",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0122",
+      "type": "paragraph",
+      "text": "“fa火法..，花火法基础，这个名字有点难读但是很好看哒。”（麦子）",
+      "spans": [
+        {
+          "text": "“fa火法..，花火法基础，这个名字有点难读但是很好看哒。”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0123",
+      "type": "paragraph",
+      "text": "“很有耐心的工作，非常好画面，爱来自瓷器。”（板）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "很有耐心的工作，非常好画面，爱来自瓷器",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "。”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（板）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0124",
+      "type": "paragraph",
+      "text": "“只有这绚丽的烟火，才能让她沾染上烟火气。”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "只有这绚丽的烟火，才能让她沾染上烟火气",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "。”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（今宵鳩鳴）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0125",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0126",
+      "type": "heading",
+      "text": "星之彩",
+      "spans": [
+        {
+          "text": "星之彩"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0127",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "b149ed4e4c12272c214b689b35533c3f3297e9827503c02967e8d5e6218b2417.png",
+          "alt": "descript",
+          "part": "word/media/image4.png"
+        }
+      ]
+    },
+    {
+      "id": "p0128",
+      "type": "paragraph",
+      "text": "作者：東雲",
+      "spans": [
+        {
+          "text": "作者：東雲"
+        }
+      ]
+    },
+    {
+      "id": "p0129",
+      "type": "paragraph",
+      "text": "“当你san值出了点问题还作死敢看天空时~尤格！”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "当你san值出了点问题还作死敢看天空时~尤格！",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0130",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0131",
+      "type": "paragraph",
+      "text": "((best quality)), ((masterpiece)), ((ultra-detailed)), (illustration), (detailed light), (an extremely delicate and beautiful), a girl, cute face, upper body, two legs, long dress, (beautiful detailed eyes), stars in the eyes, messy floating hair, colored inner hair, Starry sky adorns hair, (lots_of_big_colorful_Bubble), [pearl], [Galaxy], depth of field",
+      "spans": [
+        {
+          "text": "((best quality)), ((masterpiece)), ((ultra-detailed)), (illustration), (detailed light), (an extremely delicate and beautiful), a girl, cute face, upper body, two legs, long dress, (beautiful detailed eyes), stars in the eyes, messy floating hair, colored inner hair, Starry sky adorns hair, (lots"
+        },
+        {
+          "text": "_"
+        },
+        {
+          "text": "of_big_colorful_Bubble), [pearl], [Galaxy], depth of field"
+        }
+      ]
+    },
+    {
+      "id": "p0132",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0133",
+      "type": "paragraph",
+      "text": "lowres, bad anatomy, text, bad face, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, {blurry:1.1}, missing arms, missing legs, more than two legs, [[[small bubble]]]",
+      "spans": [
+        {
+          "text": "lowres, bad anatomy, text, bad face, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, {blurry:1.1}, missing arms, missing legs, more than two legs, [[[small bubble]]]"
+        }
+      ]
+    },
+    {
+      "id": "p0134",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0135",
+      "type": "paragraph",
+      "text": "Steps: 25, Sampler: DDIM, CFG scale: 5, Size: 1024x640, Model hash: e6e8e1fc, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Steps: 25, Sampler: DDIM, CFG scale: 5, Size: 1024x640, Model hash: e6e8e1fc, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0136",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0137",
+      "type": "paragraph",
+      "text": "“I'a I'a.Cthulhu Fhatgn! ”（麦子）",
+      "spans": [
+        {
+          "text": "“I'a I'a.Cthulhu Fhatgn! ”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0138",
+      "type": "paragraph",
+      "text": "“阿巴阿巴阿巴——sc大失败”（板）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "阿巴阿巴阿巴——sc大失败",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（板）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0139",
+      "type": "paragraph",
+      "text": "“我逐渐理解了一切。”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“我逐渐理解了一切",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "。",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "今宵鳩鳴",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0140",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0141",
+      "type": "heading",
+      "text": "沉入星海",
+      "spans": [
+        {
+          "text": "沉入星海"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0142",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "561c08aa5f2298bd6307aebbaaef78056898c22c357a557ac378902445bf84cd.png",
+          "alt": "descript",
+          "part": "word/media/image5.png"
+        }
+      ]
+    },
+    {
+      "id": "p0143",
+      "type": "paragraph",
+      "text": "作者：東雲",
+      "spans": [
+        {
+          "text": "作者：東雲"
+        }
+      ]
+    },
+    {
+      "id": "p0144",
+      "type": "paragraph",
+      "text": "“ 尤格索托斯拟人的半成品试跑，意志降临了 ”",
+      "spans": [
+        {
+          "text": "“ ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "尤格索托斯拟人的半成品试跑，意志降临了",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " ”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0145",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0146",
+      "type": "paragraph",
+      "text": "{{best quality}}, {{masterpiece}}, {{ultra-detailed}}, {illustration}, {detailed light}, {an extremely delicate and beautiful}, a girl, {beautiful detailed eyes}, stars in the eyes, messy floating hair, colored inner hair, Starry sky adorns hair, depth of field",
+      "spans": [
+        {
+          "text": "{{best quality}}, {{masterpiece}}, {{ultra-detailed}}, {illustration}, {detailed light}, {an extremely delicate and beautiful}, a girl, {beautiful detailed eyes}, stars in the eyes, messy floating hair, colored inner hair, Starry sky adorns hair, depth of field"
+        }
+      ]
+    },
+    {
+      "id": "p0147",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0148",
+      "type": "paragraph",
+      "text": "lowres, bad anatomy, text, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, {blurry:1.1}, missing arms",
+      "spans": [
+        {
+          "text": "lowres, bad anatomy, text, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, {blurry:1.1}, missing arms"
+        }
+      ]
+    },
+    {
+      "id": "p0149",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0150",
+      "type": "paragraph",
+      "text": "Steps: 25, Sampler: DDIM, CFG scale: 5, Size: 1024x640, Model hash: e6e8e1fc, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Steps: 25, Sampler: DDIM, CFG scale: 5, Size: 1024x640, Model hash: e6e8e1fc, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0151",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0152",
+      "type": "paragraph",
+      "text": "“与上面的有异曲同工之妙，拨开华丽的外表，在这之下是更纯粹的美。”（板）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "与上面的有异曲同工之妙，拨开华丽的外表，在这之下是更纯粹的美。",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（板）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0153",
+      "type": "paragraph",
+      "text": "“你在凝望深渊时，深渊...啊，他好可爱啊。”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "你在凝望深渊时，深渊...啊，他好可爱啊。”（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "今宵鳩鳴",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0154",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0155",
+      "type": "heading",
+      "text": "百溺法",
+      "spans": [
+        {
+          "text": "百"
+        },
+        {
+          "text": "溺法"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0156",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "96c8c9b13d8944fc38258ab1ae4313e29e46500a9abf1a7fb5e0120870267382.png",
+          "alt": "descript",
+          "part": "word/media/image6.png"
+        }
+      ]
+    },
+    {
+      "id": "p0157",
+      "type": "paragraph",
+      "text": "作者：药隐",
+      "spans": [
+        {
+          "text": "作者：药隐"
+        }
+      ]
+    },
+    {
+      "id": "p0158",
+      "type": "paragraph",
+      "text": "“ 百溺法随便哪种颜色都比血水古神率低，果然现在是熔炉百相的时代了！”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "百溺法随便",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "哪",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "种颜色都比血水古神率低，果然现在是熔炉百相的时代了！",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0159",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0160",
+      "type": "paragraph",
+      "text": "(watercolor), ((extremely detailed CG unity 8k wallpaper)), (game cg), ((masterpiece)), ((best quality)), ((ultra-detailed)), (1 girl), (solo), (best illustration), (extremely detailed illustration), ((disheveled hair)), ((beautiful detailed lighting)), (from above), ((an extremely delicate and beautiful)), cinematic lighting, dynamic angle, detailed wet clothes, blank stare, overexplosure, floating, (beautiful detailed eyes), side blunt bangs, small breasts, black long straight, red eyes, aqua eyes, gradient eyes, black hair, very long hair, blunt bangs, ((blood)), white dress, frills, bowties, ((expressionless)), extremely beautiful detailed water, ((lying on the lake)), ((hairs curling in the water)), (bloodred water:1.5), (red background:1.3), swirl",
+      "spans": [
+        {
+          "text": "(watercolor), ((extremely detailed CG unity 8k wallpaper)), (game cg), ((masterpiece)), ((best quality)), ((ultra-detailed)), (1 girl), (solo), (best illustration), (extremely detailed illustration), ((disheveled hair)), ((beautiful detailed lighting)), (from above), ((an extremely delicate and beautiful)), cinematic lighting, dynamic angle, detailed wet clothes, blank stare, overexplosure, floating, (beautiful detailed eyes), side blunt bangs, small breasts, black long straight, red eyes, aqua eyes, gradient eyes, black hair, very long hair, blunt bangs, ((blood)), white dress, frills, bowties, ((expressionless)), extremely beautiful detailed water, ((lying on the lake)), ((hairs curling in the water)), (bloodred water:1.5), (red background:1.3), swirl"
+        }
+      ]
+    },
+    {
+      "id": "p0161",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0162",
+      "type": "paragraph",
+      "text": "long body, long face, lowres, bad anatomy, bad hands, missing fingers, pubic hair,extra digit, fewer digits, cropped, worst quality, low quality, extra legs, extra arms, fused arms, fused legs, extra feet, fused feet, abnormal legs, abnormal shoulders, poorly drawn shoulders, blurry, misplaced arms, misplaced legs, misplaced hands, abnormal hands, watermark, username, signature, jpeg artifacts, multiple heads, abnormal face, twisted head",
+      "spans": [
+        {
+          "text": "long body, long face, lowres, bad anatomy, bad hands, missing fingers, pubic hair,extra digit, fewer digits, cropped, worst quality, low quality, extra legs, extra arms, fused arms, fused legs, extra feet, fused feet, abnormal legs, abnormal shoulders, poorly drawn shoulders, blurry, misplaced arms, misplaced legs, misplaced hands, abnormal hands, watermark, username, signature, jpeg artifacts, multiple heads, abnormal face, twisted head"
+        }
+      ]
+    },
+    {
+      "id": "p0163",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0164",
+      "type": "paragraph",
+      "text": "Sampler: Euler a, CFG scale: 4.5-5.5, Size: 768x512, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Sampler: Euler a, CFG scale: 4.5-5.5, Size: 768x512, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0165",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0166",
+      "type": "paragraph",
+      "text": "百溺法进阶：",
+      "spans": [
+        {
+          "text": "百溺法进阶",
+          "marks": [
+            "bold",
+            "italic"
+          ]
+        },
+        {
+          "text": "：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0167",
+      "type": "paragraph",
+      "text": "替换咒语：删除blood或将其替换为(__ colored blood)；__ long straight, __ eyes, __ hair, ___ dress, (___ water:1.5), (___ background:1.3)，基本使用于任意二色，多色可能会让漩涡效果消失，starry也可替换",
+      "spans": [
+        {
+          "text": "替换咒语：删除blood或将其替换为(__ colored blood)；__ long straight, __ eyes, __ hair, ___ dress, (___ water:1.5), (___ background:1.3)，基本使用于任意二色，多色可能会让漩涡效果消失",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "，starry也可替换",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0168",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0169",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0170",
+      "type": "paragraph",
+      "text": "“流血量超大啊！但是意境很不错而且也可以用进阶的百溺法变成沉到不同颜色的液体里去，拓展性很强。”（麦子）",
+      "spans": [
+        {
+          "text": "“流血量超大啊！但是意境很不错而且也可以用进阶的百溺法变成沉到不同颜色的液体里去，拓展性很强。”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0171",
+      "type": "paragraph",
+      "text": "“烧烧烧烧烧烧烧”（板）",
+      "spans": [
+        {
+          "text": "“烧烧烧烧烧烧烧”（板）",
+          "marks": [
+            "italic",
+            "strike"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0172",
+      "type": "paragraph",
+      "text": "“血血血血血血血”（antwominy）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic",
+            "strike"
+          ]
+        },
+        {
+          "text": "血血血血血血血",
+          "marks": [
+            "italic",
+            "strike"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic",
+            "strike"
+          ]
+        },
+        {
+          "text": "（antwominy）",
+          "marks": [
+            "italic",
+            "strike"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0173",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0174",
+      "type": "heading",
+      "text": "辉煌阳光法\t",
+      "spans": [
+        {
+          "text": "辉煌阳光法"
+        },
+        {
+          "text": "\t"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0175",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "1587e1738ffa852b34d8643dfb2c1cd5f0291228d2270b029b1371494bcea305.png",
+          "alt": "descript",
+          "part": "word/media/image7.png"
+        }
+      ]
+    },
+    {
+      "id": "p0176",
+      "type": "paragraph",
+      "text": "作者：千夜（QQ：1067134933）",
+      "spans": [
+        {
+          "text": "作者：千夜（QQ：1067134933）"
+        }
+      ]
+    },
+    {
+      "id": "p0177",
+      "type": "paragraph",
+      "text": "“（金毛+辉光，不会有人不喜欢叭）”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（金毛+辉光，不会有人不喜欢叭）",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0178",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0179",
+      "type": "paragraph",
+      "text": "{masterpiece},{best quality},{1girl},Amazing,beautiful detailed eyes,solo,finely detail,Depth of field,extremely detailed CG,original, extremely detailed wallpaper,{{highly detailed skin}},{{messy_hair}},{small_breasts},{{longuette},{grassland},{yellow eyes},full body, incredibly_absurdres,{gold hair}.lace,floating hair,Large number of environments,the medieval ,grace,A girl leaned her hands against the fence,ultra-detailed,illustration, birds,Altocumulus,8kwallpaper,hair_hoop,long_hair,gem necklace,hair_ornament,prospect,water eyes,wind,breeze,god ray,lawn,Mountains and lakes in the distance,The skirt sways with the wind,The sun shines through the trees,A vast expanse of grassland,fence,Blue sky,bloom,smile,glow,The grass sways in the wind",
+      "spans": [
+        {
+          "text": "{masterpiece},{best quality},{1girl},Amazing,beautiful detailed eyes,solo,finely detail,Depth of field,extremely detailed CG,original, extremely detailed wallpaper,{{highly detailed skin}},{{messy_hair}},{small_breasts},{{longuette},{grassland},{yellow eyes},full body, incredibly_absurdres,{gold hair}.lace,floating hair,Large number of environments,the medieval ,grace,A girl leaned her hands against the fence,ultra-detailed,illustration, birds,Altocumulus,8kwallpaper,hair_hoop,long_hair,gem necklace,hair_ornament,prospect,water eyes,wind,breeze,god ray,lawn,Mountains and lakes in the distance,The skirt sways with the wind,The sun shines through the trees,A vast expanse of grassland,fence,Blue sky,bloom,smile,glow,The grass sways in the wind"
+        }
+      ]
+    },
+    {
+      "id": "p0180",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0181",
+      "type": "paragraph",
+      "text": "{lowres}, {{{{{{{{{{{blurry}}}}}}}}}}}, {{{{{{{{{bad hands}}}}}}}}}, {{{{{missing fingers}}}}, {{{{{{{{{{{{{extra digit}}}}}}}}}}}}}, fewer digits, small hands, error, multiple limbs, bad feet, cropped, worst quality, low quality, normal quality, jpeg artifacts, bad anatomy, long nails, {{{{interlocked fingers}}}}, milf,ugly,duplicate,morbid,mutilated,tranny,trans,trannsexual,mutation,deformed,long neck,bad anatomy,bad proportions,extra arms,extra legs, disfigured,more than 2 nipples,malformed,mutated,hermaphrodite,out of frame,extra limbs,missing arms,missing legs,poorly drawn hands,poorty drawn face,mutation,poorly drawn,long body,multiple breasts,cloned face,gross proportions, mutated hands,bad hands,bad feet,long neck,missing limb,malformed limbs,malformed hands,fused fingers,too many fingers,extra fingers,missing fingers,extra digit,fewer digits,mutated hands and fingers,lowres,text,error,cropped,worst quality,low quality,normal quality,jpeg artifacts,signature,watermark,username,blurry,text font ui,futa,yaoi",
+      "spans": [
+        {
+          "text": "{lowres}, {{{{{{{{{{{blurry}}}}}}}}}}}, {{{{{{{{{bad hands}}}}}}}}}, {{{{{missing fingers}}}}, {{{{{{{{{{{{{extra digit}}}}}}}}}}}}}, fewer digits, small hands, error, multiple limbs, bad feet, cropped, worst quality, low quality, normal quality, jpeg artifacts, bad anatomy, long nails, {{{{interlocked fingers}}}}, milf,ugly,duplicate,morbid,mutilated,tranny,trans,trannsexual,mutation,deformed,long neck,bad anatomy,bad proportions,extra arms,extra legs, disfigured,more than 2 nipples,malformed,mutated,hermaphrodite,out of frame,extra limbs,missing arms,missing legs,poorly drawn hands,poorty drawn face,mutation,poorly drawn,long body,multiple breasts,cloned face,gross proportions, mutated hands,bad hands,bad feet,long neck,missing limb,malformed limbs,malformed hands,fused fingers,too many fingers,extra fingers,missing fingers,extra digit,fewer digits,mutated hands and fingers,lowres,text,error,cropped,worst quality,low quality,normal quality,jpeg artifacts,signature,watermark,username,blurry,text font ui,futa,yaoi"
+        }
+      ]
+    },
+    {
+      "id": "p0182",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0183",
+      "type": "paragraph",
+      "text": "CFG 7 Euler Step40",
+      "spans": [
+        {
+          "text": "CFG 7 Eu"
+        },
+        {
+          "text": "ler Step40"
+        }
+      ]
+    },
+    {
+      "id": "p0184",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0185",
+      "type": "paragraph",
+      "text": "“阳光！少女！意境和感觉都很不错，像是春天的感觉。”（麦子）",
+      "spans": [
+        {
+          "text": "“阳光！少女！意境和感觉都很不错，像是春天的感觉。”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0186",
+      "type": "paragraph",
+      "text": "“我愿面朝大海，春暖花开。”（海子）",
+      "spans": [
+        {
+          "text": "“我愿面朝大海，春暖花开。”（海子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0187",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0188",
+      "type": "heading",
+      "text": "星鬓法",
+      "spans": [
+        {
+          "text": "星鬓法",
+          "marks": [
+            "bold"
+          ]
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0189",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "953cac1cb3423508146fe3baf723728e7ad69224a815f161993ff63662c0b4e9.png",
+          "alt": "descript",
+          "part": "word/media/image8.png"
+        }
+      ]
+    },
+    {
+      "id": "p0190",
+      "type": "paragraph",
+      "text": "作者：Gloaming （QQ2762215011）",
+      "spans": [
+        {
+          "text": "作者：Gloaming （QQ2762215011）"
+        }
+      ]
+    },
+    {
+      "id": "p0191",
+      "type": "paragraph",
+      "text": "“星空和水更配哦（调整好水咒语和星咒语的量）”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "星空和水更配哦（调整好水咒语和星咒语的量）",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0192",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0193",
+      "type": "paragraph",
+      "text": "masterpiece, best quality, illustration, stars in the eyes,dishevelled hair,Starry sky adorns hair，1 girl,sparkling anime eyes,beautiful detailed eyes, beautiful detailed stars,blighting stars,emerging dark purple across with white hair，multicolored hair,beautiful detailed eyes,beautiful detailed sky, beautiful detailed water, cinematic lighting, dramatic angle,",
+      "spans": [
+        {
+          "text": "masterpiece, best quality, illustration, stars in the eyes,dishevelled hair,Starry sky adorns hair，1 girl,sparkling anime eyes,beautiful detailed eyes, beautiful detailed stars,blighting stars,emerging dark purple across with white hair，multicolored hair,beautiful detailed eyes,beautiful detailed sky, beautiful detailed water, cinematic lighting, dramatic angle,"
+        }
+      ]
+    },
+    {
+      "id": "p0194",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0195",
+      "type": "paragraph",
+      "text": "lowres, bad anatomy, bad legs,bad hands, text,error, missing fngers,extra digt ,fewer digits,cropped, wort quality ,low quality,normal quality, jpeg,artifacts,signature,watermark, username, blurry, bad feet,artist name,bad anatomy,bad hands,bad body,bad proportions，worst quality,low quality，optical_illusion",
+      "spans": [
+        {
+          "text": "lowres, bad anatomy, bad legs,bad hands, text,error, missing fngers,extra digt ,fewer digits,cropped, wort quality ,low quality,normal quality, jpeg,artifacts,signature,watermark, username, blurry, bad feet,artist name,bad anatomy,bad hands,bad body,bad proportions，worst quality,low quality，optical_illusion"
+        }
+      ]
+    },
+    {
+      "id": "p0196",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0197",
+      "type": "paragraph",
+      "text": "Steps：30   CFG: scale:6 ，Euler a",
+      "spans": [
+        {
+          "text": "Steps：30   CFG: scale:6 ，Euler a"
+        }
+      ]
+    },
+    {
+      "id": "p0198",
+      "type": "paragraph",
+      "text": "编者注：\n\t“星星作为头发超级有梦幻感~” （麦子）",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "\t",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "星星作为头发超级有梦幻感~",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " （麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0199",
+      "type": "paragraph",
+      "text": "\t“谁不向往星星呢？” （mahiru）",
+      "spans": [
+        {
+          "text": "\t",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "谁不向往星星呢？",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "” ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（mahiru）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0200",
+      "type": "paragraph",
+      "text": "“宇宙的历史如同画卷一般平铺在她的发髻之下，他从遥远的岁月中呼唤着她的名字。”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“宇宙的历史如同画卷一般平铺在她的发髻之下，他从遥远的岁月中呼唤着她的名字。”（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "今宵鳩鳴",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0201",
+      "type": "paragraph",
+      "text": "“她的眼中是星辰，也有未来”（半生为夏甗麦至冬）",
+      "spans": [
+        {
+          "text": "“她的眼中是星辰，也有未来”（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "半生为夏甗麦至冬",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0202",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0203",
+      "type": "heading",
+      "text": "森罗法",
+      "spans": [
+        {
+          "text": "森罗法",
+          "marks": [
+            "bold"
+          ]
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0204",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "b76f04a82b540878570faa77b659cad96a540074a73f7e45284db8f810d5b6af.png",
+          "alt": "descript",
+          "part": "word/media/image9.png"
+        }
+      ]
+    },
+    {
+      "id": "p0205",
+      "type": "paragraph",
+      "text": "作者：开狼（QQ1540548912）",
+      "spans": [
+        {
+          "text": "作者：开狼（QQ1540548912）"
+        }
+      ]
+    },
+    {
+      "id": "p0206",
+      "type": "paragraph",
+      "text": "“以枝叶繁花营造经典的主题画面，操作平台为官网 ”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "以枝叶繁花营造经典的主题画面，操作平台为官网",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " ”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0207",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0208",
+      "type": "paragraph",
+      "text": "super fine illustration,masterpiece, best quality,{beautiful detailed eyes},1girl,finely detail,Depth of field, 4k wallpaper,bluesky,cumulus,wind,insanely detailed frills,extremely detailed lace,BLUE SKY,very long hair,Slightly open mouth,high ponytail,silver hair,small Breasts,cumulonimbus capillatus,slender waist,There are many scattered luminous petals,Hidden in the light yellow flowers,Depth of field,She bowed her head in frustration,Many flying drops of water,Upper body exposed,Many scattered leaves,branch ,angle ,contour deepening,cinematic angle ,{{{Classic decorative border}}}",
+      "spans": [
+        {
+          "text": "super fine illustration,masterpiece, best quality,{beautiful detailed eyes},1girl,finely detail,Depth of field, 4k wallpaper,bluesky,cumulus,wind,insanely detailed frills,extremely detailed lace,BLUE SKY,very long hair,Slightly open mouth,high ponytail,silver hair,small Breasts,cumulonimbus capillatus,slender waist,There are many scattered luminous petals,Hidden in the light yellow flowers,Depth of field,She bowed her head in frustration,Many flying drops of water,Upper body exposed,Many scattered leaves,branch ,angle ,contour deepening,cinematic angle ,{{{Classic decorative border}}}"
+        }
+      ]
+    },
+    {
+      "id": "p0209",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0210",
+      "type": "paragraph",
+      "text": "不   需   要",
+      "spans": [
+        {
+          "text": "不   需   要",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0211",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0212",
+      "type": "paragraph",
+      "text": "Steps: 50    Sampler: DDIM     scale:8    Size: 512x1024，1024x1024",
+      "spans": [
+        {
+          "text": "Steps: 50    Sampler: DDIM     scale:8    Size: 512x1024，1024x1024"
+        }
+      ]
+    },
+    {
+      "id": "p0213",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0214",
+      "type": "paragraph",
+      "text": "“不需要反咒 rua？！可以试着跑跑看画框很好看哒！”（麦子）",
+      "spans": [
+        {
+          "text": "“不需要反咒 rua？！可以试着跑跑看画框很好看哒！”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0215",
+      "type": "paragraph",
+      "text": "“姐姐斯哈斯哈~”（半生为夏甗麦至冬）",
+      "spans": [
+        {
+          "text": "“姐姐斯哈斯哈~”（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "半生为夏甗麦至冬",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0216",
+      "type": "paragraph",
+      "text": "“斯哈斯哈斯哈斯哈~”（mahiru）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "斯哈斯哈",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "斯哈斯哈~”（mahiru）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0217",
+      "type": "paragraph",
+      "text": "“别在这立法典！”（antwominy）",
+      "spans": [
+        {
+          "text": "“别在这",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "立",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "法典！”（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0218",
+      "type": "paragraph",
+      "text": "“就在这立法典！”（板）",
+      "spans": [
+        {
+          "text": "“就在这立法典！”（板）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0219",
+      "type": "paragraph",
+      "text": "“上面这些人的反应.....我要起鸡皮疙瘩了。” (老年痴呆的疾风法师）",
+      "spans": [
+        {
+          "text": "“上面这些人的反应.....我要起鸡皮疙瘩了。” ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "(老年痴呆的疾风法师）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0220",
+      "type": "paragraph",
+      "text": "“姐姐踩我！”（孤辰Null）",
+      "spans": [
+        {
+          "text": "“姐姐踩我",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "！",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（孤辰Null）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0221",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0222",
+      "type": "heading",
+      "text": "星天使",
+      "spans": [
+        {
+          "text": "星天使"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0223",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "3d9d701f526e0660aade21a80a2739019c015df2eaa4e5125f1512ed9ba72c96.png",
+          "alt": "descript",
+          "part": "word/media/image10.png"
+        }
+      ]
+    },
+    {
+      "id": "p0224",
+      "type": "paragraph",
+      "text": "作者：東雲",
+      "spans": [
+        {
+          "text": "作者：東雲"
+        }
+      ]
+    },
+    {
+      "id": "p0225",
+      "type": "paragraph",
+      "text": "“别看这，看图 ”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "别看这，看图",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " ”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0226",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0227",
+      "type": "paragraph",
+      "text": "{{best quality}}, {{masterpiece}}, {{ultra-detailed}}, {illustration}, {detailed light}, {an extremely delicate and beautiful}, {beautiful detailed eyes}, {sunlight}, {{extremely light}}, {{extremely clothes}}, {{{Holy Light}}}, dynamic angle, a girl, {{angel}}, solo, {{{loli}}}, Light particle, very_long_hair, white_hair, yellow_eyes, {{glowing eyes}}, {{{expressionless}}}, [[light_smile]], [[[[white Tulle skirt]]]], {white silk}, looking_at_viewer, {{{{angel_wings}}}}, {{large_wings}}, multiple_wings, {angel_halo}, [[[starry sky]]], {{dusk_sky}}, {{Floating light spot}}, {{Lots of feathers}}",
+      "spans": [
+        {
+          "text": "{{best quality}}, {{masterpiece}}, {{ultra-detailed}}, {illustration}, {detailed light}, {an extremely delicate and beautiful}, {beautiful detailed eyes}, {sunlight}, {{extremely light}}, {{extremely clothes}}, {{{Holy Light}}}, dynamic angle, a girl, {{angel}}, solo, {{{loli}}}, Light particle, very_long_hair, white_hair, yellow_eyes, {{glowing eyes}}, {{{expressionless}}}, [[light_smile]], [[[[white Tulle skirt]]]], {white silk}, looking_at_viewer, {{{{angel_wings}}}}, {{large_wings}}, multiple_wings, {angel_halo}, [[[starry sky]]], {{dusk_sky}}, {{Floating light spot}}, {{Lots of feathers}}"
+        }
+      ]
+    },
+    {
+      "id": "p0228",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0229",
+      "type": "paragraph",
+      "text": "lowres, bad anatomy, text, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, missing arms, big breasts, head_wings, dutch angle, furrowed brow raised eyebrows, looking away, thin, petite, Skirt lift, {{smile}}",
+      "spans": [
+        {
+          "text": "lowres, bad anatomy, text, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, missing arms, big breasts, head_wings, dutch angle, furrowed brow raised eyebrows, looking away, thin, petite, Skirt lift, {{smile}}"
+        }
+      ]
+    },
+    {
+      "id": "p0230",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0231",
+      "type": "paragraph",
+      "text": "Steps: 42, Sampler: Euler, CFG scale: 7 Size: 1024x576, Model hash: e6e8e1fc, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Steps: 42, Sampler: Euler, CFG scale: 7 Size: 1024x576, Model hash: e6e8e1fc, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0232",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0233",
+      "type": "paragraph",
+      "text": "“东云大佬的星还是好好看prprpr”（麦子）",
+      "spans": [
+        {
+          "text": "“东云大佬的星还是好好看prprpr”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0234",
+      "type": "paragraph",
+      "text": "“救赎我。\"(今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“救赎我。\"(今宵鳩鳴）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0235",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0236",
+      "type": "heading",
+      "text": "黄金律",
+      "spans": [
+        {
+          "text": "黄金律"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0237",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "139fca608d30520bb135dccc693b44eed8e1de6e8451946f7567e32dbd813a60.png",
+          "alt": "descript",
+          "part": "word/media/image11.png"
+        }
+      ]
+    },
+    {
+      "id": "p0238",
+      "type": "paragraph",
+      "text": "作者：Doge（QQ 575565786）",
+      "spans": [
+        {
+          "text": "作者：Doge（QQ 575565786）"
+        }
+      ]
+    },
+    {
+      "id": "p0239",
+      "type": "paragraph",
+      "text": "“ 金发！金瞳！金衣！金饰！金屋！金殿！反正金闪闪就是了！”",
+      "spans": [
+        {
+          "text": "“ ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "金发！金瞳！金衣！金饰！金屋！金殿！反正金闪闪就是了！",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0240",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0241",
+      "type": "paragraph",
+      "text": "{{masterpiece}}, best quality, Amazing, {beautiful detailed eyes}, {1girl}, extremely detailed CG unity 8k wallpaper, highly detailed, official_art, highres, original, blonde hair, yellow eyes, white skin, slim legs, mature female, sunrise, golden sky, magnificent architecture, beautiful detailed sky, overexposure, detailed background, delicate gold metal decorations",
+      "spans": [
+        {
+          "text": "{{masterpiece}}, best quality, Amazing, {beautiful detailed eyes}, {1girl}, extremely detailed CG unity 8k wallpaper, highly detailed, official_art, highres, original, blonde hair, yellow eyes, white skin, slim legs, mature female, sunrise, golden sky, magnificent architecture, beautiful detailed sky, overexposure, detailed background, delicate gold metal decorations"
+        }
+      ]
+    },
+    {
+      "id": "p0242",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0243",
+      "type": "paragraph",
+      "text": "bad feet_hand_finger_leg_eye,missing fingers,worst low normal quality,bad face,blurry:1.1,Asymmetrical eyes,Simple background, mutation, poorly drawn, huge breasts, huge haunch, huge thighs, more than 2 nipples, huge calf, bad anatomy, liquid body, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad proportions, bad shadow, uncoordinated body, unnatural body, text, ui, error, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs",
+      "spans": [
+        {
+          "text": "bad feet_hand_finger_leg_eye,missing fingers,worst low normal quality,bad face,blurry:1.1,Asymmetrical eyes,Simple background, mutation, poorly drawn, huge breasts, huge haunch, huge thighs, more than 2 nipples, huge calf, bad anatomy, liquid body, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad proportions, bad shadow, uncoordinated body, unnatural body, text, ui, error, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs"
+        }
+      ]
+    },
+    {
+      "id": "p0244",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0245",
+      "type": "paragraph",
+      "text": "Steps: 51, Sampler: Euler a, CFG scale: 6, Size: 1024x1024, Model hash: 925997e9",
+      "spans": [
+        {
+          "text": "Steps: 51, Sampler: Euler a, CFG scale: 6, Size: 1024x1024, Model hash: 925997e9"
+        }
+      ]
+    },
+    {
+      "id": "p0246",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0247",
+      "type": "paragraph",
+      "text": "“一般通过吉尔伽美什并感。”（板）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "一般通过吉尔伽美什并感。",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（板）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0248",
+      "type": "paragraph",
+      "text": "“哇是金子呢，有种回去打怪猎的感觉，黄金武器别跑！”（麦子）",
+      "spans": [
+        {
+          "text": "“哇是金子呢，有种回去打怪猎的感觉，黄金武器别跑！”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0249",
+      "type": "paragraph",
+      "text": "“看起来像绚辉龙，容我先吃顿猫饭。”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“看起来像绚辉龙，容我先吃顿猫饭。”（今宵鳩鳴）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0250",
+      "type": "paragraph",
+      "text": "“富婆！！饿饿！！软饭！！。”（某驾校校长）",
+      "spans": [
+        {
+          "text": "“富婆！！饿饿！！软饭！！。”（某驾校校长）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0251",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0252",
+      "type": "heading",
+      "text": "机凯姬 改",
+      "spans": [
+        {
+          "text": "机凯"
+        },
+        {
+          "text": "姬 "
+        },
+        {
+          "text": "改"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0253",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "8dc9060b65cfcd065db1eb07dc30e496183a79b17e60fa6606cdf07ba5633aaa.png",
+          "alt": "descript",
+          "part": "word/media/image12.png"
+        }
+      ]
+    },
+    {
+      "id": "p0254",
+      "type": "paragraph",
+      "text": "作者：Gloaming （QQ2762215011）",
+      "spans": [
+        {
+          "text": "作者："
+        },
+        {
+          "text": "G"
+        },
+        {
+          "text": "loaming （QQ2762215011"
+        },
+        {
+          "text": "）"
+        }
+      ]
+    },
+    {
+      "id": "p0255",
+      "type": "paragraph",
+      "text": " 竖版和横板生成的图有不少差别，竖着容易生成一人一萝卜，横着出机凯姬。出图低概率萝卜会把人吞了",
+      "spans": [
+        {
+          "text": " ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "竖版和横板生成的图有不少差别，竖着容易生成一人一萝卜，横着出机凯姬。出图低概率萝卜会把人吞了",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0256",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0257",
+      "type": "paragraph",
+      "text": "masterpiece, best quality, illustration, beautiful detailed eyes,colorful background,mechanical prosthesis,mecha coverage,emerging dark purple across with white hair,pig tails,disheveled hair,fluorescent purple,cool movement,rose red eyes,beatiful detailed cyberpunk city，multicolored hair,beautiful detailed glow,1 girl, expressionless,cold expression,insanity, long bangs,long hair, lace,dynamic composition, motion, ultra - detailed, incredibly detailed, a lot of details, amazing fine details and brush strokes, smooth, hd semirealistic anime cg concept art digital painting",
+      "spans": [
+        {
+          "text": "masterpiece, best quality, illustration, beautiful detailed eyes,colorful background,mechanical prosthesis,mecha coverage,emerging dark purple across with white hair,pig tails,disheveled hair,fluorescent purple,cool movement,rose red eyes,beatiful detailed cyberpunk city，multicolored hair,beautiful detailed glow,1 girl, expressionless,cold expression,insanity, long bangs,long hair, lace,dynamic composition, motion, ultra - detailed, incredibly detailed, a lot of details, amazing fine details and brush strokes, smooth, hd semirealistic anime cg concept art digital painting"
+        }
+      ]
+    },
+    {
+      "id": "p0258",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0259",
+      "type": "paragraph",
+      "text": "lowres, bad anatomy, bad legs,bad hands, text,error, missing fingers,extra digt ,fewer digits,cropped, worst quality ,low quality,normal quality, jpeg,artifacts,signature,watermark, username, blurry, bad feet,artist name,bad anatomy,bad hands,bad body,bad proportions，worst quality,low quality，optical_illusion",
+      "spans": [
+        {
+          "text": "lowres, bad anatomy, bad legs,bad hands, text,error, missing f"
+        },
+        {
+          "text": "i"
+        },
+        {
+          "text": "ngers,extra digt ,fewer digits,cropped, wor"
+        },
+        {
+          "text": "s"
+        },
+        {
+          "text": "t quality ,low quality,normal quality, jpeg,artifacts,signature,watermark, username, blurry, bad feet,artist name,bad anatomy,bad hands,bad body,bad proportions，worst quality,low quality，optical_illusion"
+        }
+      ]
+    },
+    {
+      "id": "p0260",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0261",
+      "type": "paragraph",
+      "text": "参数：Steps：25   CFG: scale:4 euler a",
+      "spans": [
+        {
+          "text": "参数：Steps：25   CFG: scale:4 euler a"
+        }
+      ]
+    },
+    {
+      "id": "p0262",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0263",
+      "type": "paragraph",
+      "text": "“哇是机娘！冰冷的机器和眼神rua！”（麦子）",
+      "spans": [
+        {
+          "text": "“哇是机娘！冰冷的机器和眼神rua！”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0264",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0265",
+      "type": "heading",
+      "text": "人鱼法",
+      "spans": [
+        {
+          "text": "人鱼法"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0266",
+      "type": "paragraph",
+      "text": "\t\t作者：岚心",
+      "spans": [
+        {
+          "image": "b36b492015a2f867aefb079756c823ac8a55d7222f7b4d465b3383df8b2297bd.png",
+          "alt": "descript",
+          "part": "word/media/image13.png"
+        },
+        {
+          "text": "\t"
+        },
+        {
+          "text": "\t"
+        },
+        {
+          "text": "作者：岚心"
+        }
+      ]
+    },
+    {
+      "id": "p0267",
+      "type": "paragraph",
+      "text": "“呜呜，人鱼尾巴好难跑 ”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "呜呜，人鱼尾巴好难跑",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " ”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0268",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0269",
+      "type": "paragraph",
+      "text": "{long hair},{revealing dress}, {elbow gloves },{{{{beautiful mermaid}}}},{smirk},{nose blush },stretch,Bare arms,Bare navel, (incredibly_absurdres), best quality,beautiful detailed eyes, blue_hair, (highly detailed beautiful fishtail:1.6), (((human hands))), (((masterpiece))), (blue_eyes), ((medium_breasts)), (the lower body is a fish:1.9)AND(no human thigh:1.2), seaweed, (full body), (white seashell), (curved and slender fish tail), (the lower body is bare:1.1), {beautiful tailfin}, ((underwater)), (illustration), detailed water, ((a extremely delicate and beautiful girl)), (underwater forest), ((sunlight)), ((fishes)), (floating), watercolor_(medium), ((an extremely delicate and beautiful)), ((coral)), floating hair, glowing eyes, (splash), (detailed glow), ((Tyndall effect)), (landscape), hair_ornament, (small whirlpool), ((The sensation of water flowing)), (detailed scales on a mermaid)",
+      "spans": [
+        {
+          "text": "{long hair},{revealing dress}, {elbow gloves },{{{{beautiful mermaid}}}},{smirk},{nose blush },stretch,Bare arms,Bare navel, (incredibly_absurdres), best quality,beautiful detailed eyes, blue_hair, (highly detailed beautiful fishtail:1.6), (((human hands))), (((masterpiece))), (blue_eyes), ((medium_breasts)), (the lower body is a fish:1.9)AND(no human thigh:1.2), seaweed, (full body), (white seashell), (curved and slender fish tail), (the lower body is bare:1.1), {beautiful tailfin}, ((underwater)), (illustration), detailed water, ((a extremely delicate and beautiful girl)), (underwater forest), ((sunlight)), ((fishes)), (floating), watercolor_(medium), ((an extremely delicate and beautiful)), ((coral)), floating hair, glowing eyes, (splash), (detailed glow), ((Tyndall effect)), (landscape), hair_ornament, (small whirlpool), ((The sensation of water flowing)), (detailed scales on a mermaid)"
+        }
+      ]
+    },
+    {
+      "id": "p0270",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0271",
+      "type": "paragraph",
+      "text": "lowres, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts,signature, watermark, username, blurry, artist name, (human thighs:1.5), hips, foot, the hand becomes a fishtail, thigh_gap, thighs, the lower body is human, (two legs:1.5), multiple breasts, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2), bad shadow, ugly, (extra legs:1.5), (too long tail:1.5), one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit",
+      "spans": [
+        {
+          "text": "lowres, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts,signature, watermark, username, blurry, artist name, (human thighs:1.5), hips, foot, the hand becomes a fishtail, thigh_gap, thighs, the lower body is human, (two legs:1.5), multiple breasts, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2), bad shadow, ugly, (extra legs:1.5), (too long tail:1.5), one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit"
+        }
+      ]
+    },
+    {
+      "id": "p0272",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0273",
+      "type": "paragraph",
+      "text": "Steps: 80, Sampler: Euler a, CFG scale: 6",
+      "spans": [
+        {
+          "text": "Steps: 80, Sampler: Euler a, CFG scale: 6"
+        }
+      ]
+    },
+    {
+      "id": "p0274",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0275",
+      "type": "paragraph",
+      "text": "“人鱼其实很难生成的，这个的效果很不错。”（麦子）",
+      "spans": [
+        {
+          "text": "“人鱼其实很难生成的，这个的效果很不错。”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0276",
+      "type": "heading",
+      "text": "末日  ",
+      "spans": [
+        {
+          "text": "末日  "
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0277",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "702ef80adce7e2f179d9044a3da46ba40ff8ef7872d7b1478820e28e3d596543.png",
+          "alt": "descript",
+          "part": "word/media/image14.png"
+        }
+      ]
+    },
+    {
+      "id": "p0278",
+      "type": "paragraph",
+      "text": "作者：某驾校校长",
+      "spans": [
+        {
+          "text": "作者："
+        },
+        {
+          "text": "某驾校校长"
+        }
+      ]
+    },
+    {
+      "id": "p0279",
+      "type": "paragraph",
+      "text": "“混蛋..混蛋混蛋混蛋！！明明...明明说好要一起..一起活下去的啊...骗子..骗子！！”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "混蛋..混蛋混蛋混蛋！！明明...明明说好要一起..一起活下去的啊...骗子..骗子！！",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0280",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0281",
+      "type": "paragraph",
+      "text": "full body,Blood Mist, background_Urban rooftop,1 girl,despair,blood sakura,((masterpiece)), (((best quality))), ((ultra-detailed)), ((illustration)), ((disheveled hair)),Blood Cherry Blossom,torn clothes,crying with eyes open,solo,Blood Rain,bandages,Gunpowder smoke,beautiful deatailed shadow, Splashing blood,dust,tyndall effect",
+      "spans": [
+        {
+          "text": "full body,Blood Mist, background_Urban rooftop,1 girl,despair,blood sakura,((masterpiece)), (((best quality))), ((ultra-detailed)), ((illustration)), ((disheveled hair)),Blood Cherry Blossom,torn clothes,crying with eyes open,solo,Blood Rain,bandages,Gunpowder smoke,beautiful deatailed shadow, Splashing blood,dust,tyndall effect"
+        }
+      ]
+    },
+    {
+      "id": "p0282",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0283",
+      "type": "paragraph",
+      "text": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry,missing fingers,bad hands,missing arms, long neck, Humpbacked",
+      "spans": [
+        {
+          "text": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry,missing fingers,bad hands,missing arms, long neck, Humpbacked"
+        }
+      ]
+    },
+    {
+      "id": "p0284",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0285",
+      "type": "paragraph",
+      "text": "Step50, Sampler: 通用, CFG scale: 14, Size: 1408x960, Model hash: e6e8e1fc, Eta: 0.67, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Step50, Sampler: 通用, CFG scale: 14, Size: 1408x960, Model hash: e6e8e1fc, Eta: 0.67, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0286",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0287",
+      "type": "paragraph",
+      "text": "“好好好大！！难得的高分辨率生成，而且末日风格也很独特。”（麦子）",
+      "spans": [
+        {
+          "text": "“好好好大！！难得的高分辨率生成，而且末日风格也很独特。”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0288",
+      "type": "paragraph",
+      "text": "“活下去。”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“活下去。”（今宵鳩鳴）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0289",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0290",
+      "type": "heading",
+      "text": "碎梦",
+      "spans": [
+        {
+          "text": "碎梦"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0291",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "e67b5b9e896de40b2e365421bb59cc4b658b0dec7dbfd5c889ef9d98d210a695.png",
+          "alt": "descript",
+          "part": "word/media/image15.png"
+        }
+      ]
+    },
+    {
+      "id": "p0292",
+      "type": "paragraph",
+      "text": "作者：某驾校校长",
+      "spans": [
+        {
+          "text": "作者："
+        },
+        {
+          "text": "某驾校校长"
+        }
+      ]
+    },
+    {
+      "id": "p0293",
+      "type": "paragraph",
+      "text": " “【滴！机体损耗百分之七十！】",
+      "spans": [
+        {
+          "text": " ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "【滴！机体损耗百分之七十！】",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0294",
+      "type": "paragraph",
+      "text": "可能..跟你见最后一面的时候到了...",
+      "spans": [
+        {
+          "text": "可能..跟你见最后一面的时候到了...",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0295",
+      "type": "paragraph",
+      "text": "【滴！机体损...损耗百分之八十！】",
+      "spans": [
+        {
+          "text": "【滴！机体损...损耗百分之八十！】",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0296",
+      "type": "paragraph",
+      "text": "さらば  my...daring...",
+      "spans": [
+        {
+          "text": "さらば  my...daring...",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0297",
+      "type": "paragraph",
+      "text": "【滴！机...机体损...损耗百分之......】”",
+      "spans": [
+        {
+          "text": "【滴！机...机体损...损耗百分之......】",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0298",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0299",
+      "type": "paragraph",
+      "text": "(masterpiece), black hair,red eyes,1girl,solo,((delicate face)),((an extremely delicate and beautiful)),strange,Space opera,Space port,robot arm,elbow_gloves,night,glisten,stare,cyberpunk,((((citylight)))),((masterpiece)), (((best quality))), (beautiful detailed eyes),((ultra-detailed)), ((illustration)), ((disheveled hair)),science fiction,bodysuit,Mechanical armor headdress,(bare shoulders)",
+      "spans": [
+        {
+          "text": "(masterpiece), black hair,red eyes,1girl,solo,((delicate face)),((an extremely delicate and beautiful)),strange,Space opera,Space port,robot arm,elbow_gloves,night,glisten,stare,cyberpunk,((((citylight)))),((masterpiece)), (((best quality))), (beautiful detailed eyes),((ultra-detailed)), ((illustration)), ((disheveled hair)),science fiction,bodysuit,Mechanical armor headdress,(bare shoulders)"
+        }
+      ]
+    },
+    {
+      "id": "p0300",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0301",
+      "type": "paragraph",
+      "text": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry,missing fingers,bad hands,missing arms, long neck, Humpbacked,long neck,",
+      "spans": [
+        {
+          "text": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry,missing fingers,bad hands,missing arms, long neck, Humpbacked,long neck"
+        },
+        {
+          "text": ","
+        }
+      ]
+    },
+    {
+      "id": "p0302",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0303",
+      "type": "paragraph",
+      "text": "Steps: 48, Sampler: LMS Karras, CFG scale: 15, Size: 1152x640, Model hash: e6e8e1fc, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Steps: 48, Sampler: LMS Karras, CFG scale: 15, Size: 1152x640, Model hash: e6e8e1fc, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0304",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0305",
+      "type": "paragraph",
+      "text": "“呜呜呜呜，啊呜呜，呜呜呜呜呜呜呜...”（板，but with 刀片）",
+      "spans": [
+        {
+          "text": "“呜呜呜呜，啊呜呜，呜呜呜呜呜呜呜...”（板，but with 刀片）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0306",
+      "type": "paragraph",
+      "text": "“博娘~！而且背景那种绵延不绝的城市很有感觉。”（麦子）",
+      "spans": [
+        {
+          "text": "“博娘~！而且背景那种绵延不绝的城市很有感觉。”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0307",
+      "type": "paragraph",
+      "text": "“背景很赞！人物很有质感！”（antwominy）",
+      "spans": [
+        {
+          "text": "“背景很赞！人物很有质感！”（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0308",
+      "type": "paragraph",
+      "text": "“不愧是我老婆！欸嘿嘿嘿！”（某驾校校长）",
+      "spans": [
+        {
+          "text": "“不愧是我老婆！欸嘿嘿嘿！”（某驾校校长）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0309",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0310",
+      "type": "heading",
+      "text": "幻碎梦",
+      "spans": [
+        {
+          "text": "幻碎梦"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0311",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "6b581349d40bce211bbafa155ae02abc0750710e2af397f42c46ba62c1f4f541.png",
+          "alt": "descript",
+          "part": "word/media/image16.png"
+        }
+      ]
+    },
+    {
+      "id": "p0312",
+      "type": "paragraph",
+      "text": "作者：离露（QQ：1123820886 ）",
+      "spans": [
+        {
+          "text": "作者：离露（QQ：1123820886 ）"
+        }
+      ]
+    },
+    {
+      "id": "p0313",
+      "type": "paragraph",
+      "text": "“我曾有一个破碎的梦。梦里看不到光，旁人在高声说话，但我却听不清……”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "我曾有一个破碎的梦。梦里看不到光，旁人在高声说话，但我",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "却",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "听不清……”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0314",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0315",
+      "type": "paragraph",
+      "text": "8k Wallpaper,grand,(((masterpiece))), (((best quality))), ((ultra-detailed)), (illustration), ((an extremely delicate and beautiful)),dynamic angle,rainbow hair,detailed cute anime face,((loli)),(((masterpiece))),an extremely delicate and beautiful girl,flower,cry,water,corrugated,flowers tire,broken glass,(broken screen),atlantis,transparent glass",
+      "spans": [
+        {
+          "text": "8k Wallpaper,grand,(((masterpiece))), (((best quality))), ((ultra-detailed)), (illustration), ((an extremely delicate and beautiful)),dynamic angle,rainbow hair,detailed cute anime face,((loli)),(((masterpiece))),an extremely delicate and beautiful girl,flower,cry,water,corrugated,flowers tire,broken glass,(broken screen),atlantis,transparent glass"
+        }
+      ]
+    },
+    {
+      "id": "p0316",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0317",
+      "type": "paragraph",
+      "text": "lowres, bad anatomy, bad hands, text,error, missing fingers,extra digt ,fewer digits,cropped, wort quality ,low quality,normal quality, jpeg artifacts,signature,watermark, username, blurry, bad feet,nsfw,Deformed body,spectacles,Deformed face,blue face",
+      "spans": [
+        {
+          "text": "lowres, bad anatomy, bad hands, text,error, missing f"
+        },
+        {
+          "text": "i"
+        },
+        {
+          "text": "ngers,extra digt ,fewer digits,cropped, wort quality ,low quality,normal quality, jpeg artifacts,signature,watermark, username, blurry, bad feet,nsfw,Deformed body,spectacles,Deformed face,blue face"
+        }
+      ]
+    },
+    {
+      "id": "p0318",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0319",
+      "type": "paragraph",
+      "text": "Steps: 50, Sampler: Euler, CFG scale: 12, Size: 1024x512, Model hash: e6e8e1fc, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Steps: 50, Sampler: Euler, CFG scale: 12, Size: 1024x512, Model hash: e6e8e1fc, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0320",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0321",
+      "type": "paragraph",
+      "text": "“如梦如幻，破碎之美。”（antwominy）",
+      "spans": [
+        {
+          "text": "“如梦如幻，破碎之美。”（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0322",
+      "type": "paragraph",
+      "text": "“很抱歉，但是...梦该醒了”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“很抱歉，但是...梦该醒了”（今宵鳩鳴）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0323",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0324",
+      "type": "heading",
+      "text": "血法改",
+      "spans": [
+        {
+          "text": "血法改"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0325",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "d364719a79c766550b04118da1372cbb9af9672b36f3b70c7bfa4d70910f3a83.png",
+          "alt": "descript",
+          "part": "word/media/image17.png"
+        }
+      ]
+    },
+    {
+      "id": "p0326",
+      "type": "paragraph",
+      "text": "作者：千秋夢（QQ：1798780261 ）",
+      "spans": [
+        {
+          "text": "作者：千秋夢（QQ：1798780261 ）"
+        }
+      ]
+    },
+    {
+      "id": "p0327",
+      "type": "paragraph",
+      "text": "“此法对分辨率和步数要求较高，慎重使用。”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "此法对分辨率和步数要求较高，慎重使用。”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0328",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0329",
+      "type": "paragraph",
+      "text": "((solo)),best quality,Amazing,1girl,extremely detailed CG unity 8k wallpaper, masterpiece,(loli),(white hair),(((red streaked hair))), red eyes, (((full body))),(red hair), (((((Hold a red sword))))), (angry face)，(beautiful detailed eyes), ((Blood drop)),((Blood fog)),light shafts, soft focus, character focus,disheveled hair,long bangs, hairs between eyes, looking at viewer,lowing hair,((Splashing blood))),Long hair,((Bloodstain)),Fighting stance,{{{{{watercolor_(medium)}}}},(((masterpiece))),((white clock)),((ultra-detailed))，((Covered in blood)),flowing hair,Exquisite Flame, {{{{{{extremely beautiful detailed anime face}}}}}},dynamic angle, floating, (shine), extremely delicate and beautiful girls, bright skin, (best illustration), (best shadow), finely detail, Depth of field (bloom), (painting),{ very delicate light, perfect and delicate limbs},beautiful detailed dress,Flying red petals,Holy lighting",
+      "spans": [
+        {
+          "text": "((solo)),best quality,Amazing,1girl,extremely detailed CG unity 8k wallpaper, masterpiece,(loli),(white hair),(((red streaked hair))), red eyes, (((full body))),(red hair), (((((Hold a red sword))))), (angry face)，(beautiful detailed eyes)"
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "((Blood drop)),((Blood fog)),light shafts, soft focus, character focus,disheveled hair,long bangs, hairs between eyes, looking at viewer,lowing hair,((Splashing blood))),Long hair,((Bloodstain)),Fighting stance,{{{{{watercolor_(medium)}}}},(((masterpiece))),((white clock)),((ultra-detailed))，((Covered in blood)),flowing hair,Exquisite Flame, {{{{{{extremely beautiful detailed anime face}}}}}},dynamic angle, floating, (shine), extremely delicate and beautiful girls, bright skin, (best illustration), (best shadow), finely detail, Depth of field (bloom), (painting),{ very delicate light, perfect and delicate limbs},beautiful detailed dress,Flying red petals,Holy lighting"
+        }
+      ]
+    },
+    {
+      "id": "p0330",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0331",
+      "type": "paragraph",
+      "text": "(mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , liquid body, text font ui, long neck, uncoordinated body,fused ears,huge breasts,((((ugly))))",
+      "spans": [
+        {
+          "text": "(mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , liquid body, text font ui, long neck, uncoordinated body,fused ears,huge breasts,((((ugly))))"
+        }
+      ]
+    },
+    {
+      "id": "p0332",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0333",
+      "type": "paragraph",
+      "text": "Steps: 60, Sampler: Euler a, CFG scale: 7, Size: 1600x768",
+      "spans": [
+        {
+          "text": "Steps: 60, Sampler: Euler a, CFG scale: 7, Size: 1600x768"
+        }
+      ]
+    },
+    {
+      "id": "p0334",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0335",
+      "type": "paragraph",
+      "text": "“为抽UR而化身时间刺客，判定为真大佬。”（antwominy）",
+      "spans": [
+        {
+          "text": "“为抽UR而化身时间刺客，判定为真大佬。”（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0336",
+      "type": "paragraph",
+      "text": "“血液变成了很好看的花，而且对比很强烈好厉害！”（麦子）",
+      "spans": [
+        {
+          "text": "“血液变成了很好看的花，而且对比很强烈好厉害！”（麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0337",
+      "type": "paragraph",
+      "text": "“为了一张图而跑出数千张图，十分佩服作者对于画面美感的极致追求。”（老年痴呆的疾风法师）",
+      "spans": [
+        {
+          "text": "“为了一张图而跑出数千张图，十分佩服作者对于画面美感的极致追求。”（老年痴呆的疾风法师）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0338",
+      "type": "paragraph",
+      "text": "“帅死了！”（板）",
+      "spans": [
+        {
+          "text": "“帅死了！”（板）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0339",
+      "type": "paragraph",
+      "text": "“抽卡！！！”（今宵鳩鳴） ",
+      "spans": [
+        {
+          "text": "“抽卡！！！”（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "今宵鳩鳴",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " ",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0340",
+      "type": "paragraph",
+      "text": "“佬！！！贴贴！”（半生为夏甗麦至冬）",
+      "spans": [
+        {
+          "text": "“佬！！！贴贴！”（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "半生为夏甗麦至冬",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0341",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0342",
+      "type": "heading",
+      "text": "留影术",
+      "spans": [
+        {
+          "text": "留影术"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0343",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "b06fceb39c5453fd54d2c92ec0786d07e00070f5c6311d5eec4035278e4a3779.png",
+          "alt": "descript",
+          "part": "word/media/image18.png"
+        }
+      ]
+    },
+    {
+      "id": "p0344",
+      "type": "paragraph",
+      "text": "作者：黄砂",
+      "spans": [
+        {
+          "text": "作者：黄砂"
+        }
+      ]
+    },
+    {
+      "id": "p0345",
+      "type": "paragraph",
+      "text": "“人人有功练？（不是）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "人人有功练？（不是）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0346",
+      "type": "paragraph",
+      "text": "把多余的词条都去掉的纯魔咒极简版，{}强化comic词条可以做出更偏向二次元的画风，弱化comic加强质量词条可以得到更加写实的画风，可塑性强，出图质量较为稳定，在75%左右。加入floating hair词条会更灵动活泼。不建议加全身类的词条。”",
+      "spans": [
+        {
+          "text": "把多余的词条都去掉的纯魔咒极简版，{}强化comic词条可以做出更偏向二次元的画风，弱化comic加强质量词条可以得到更加写实的画风，可塑性强，出图质量较为稳定，在75%左右。加入floating hair词条会更灵动活泼。不建议加全身类的词条。”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0347",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0348",
+      "type": "paragraph",
+      "text": "1male,solo,(Masterpiece), ((best quality)),beautifully painted,highly detailed,detailed clothes,detailed face,detailed eyes,{{intricate detail}},detailed background,dramatic shadows,black and white,monochrome,{{comic}},cross necklace,Cassock",
+      "spans": [
+        {
+          "text": "1male,solo,(Masterpiece), ((best quality)),beautifully painted,highly detailed,detailed clothes,detailed face,detailed eyes,{{intricate detail}},detailed background,dramatic shadows,black and white,monochrome,{{comic}},cross necklace,Cassock"
+        }
+      ]
+    },
+    {
+      "id": "p0349",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0350",
+      "type": "paragraph",
+      "text": "longbody,lowres, bad anatomy, bad hands, missing fingers, pubic hair,extra digit, fewer digits, cropped, worst quality, low quality,lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, jpeg artifacts, signature,username, blurry,missing fingers,bad hands,missing arms,extra fingers,poorly drawn hands,poorly drawn face,malformed limbs,extra hands",
+      "spans": [
+        {
+          "text": "longbody,lowres, bad anatomy, bad hands, missing fingers, pubic hair,extra digit, fewer digits, cropped, worst quality, low quality,lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, jpeg artifacts, signature,username, blurry,missing fingers,bad hands,missing arms,extra fingers,poorly drawn hands,poorly drawn face,malformed limbs,extra hands"
+        }
+      ]
+    },
+    {
+      "id": "p0351",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0352",
+      "type": "paragraph",
+      "text": "Steps: 100,  Sampler: Euler a,  CFG scale: 10.5 ",
+      "spans": [
+        {
+          "text": "Steps: 100,  Sampler: Euler a,  CFG scale: 10.5 "
+        }
+      ]
+    },
+    {
+      "id": "p0353",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0354",
+      "type": "paragraph",
+      "text": "“阴影之中…？”（antwominy）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "阴影之中…？",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0355",
+      "type": "paragraph",
+      "text": "“谁说一定要色彩丰富才行，给我过来罚抄美术史一百遍。”  (老年痴呆的疾风法师）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "谁说一定要色彩丰富才行，给我过来罚抄美术史一百遍",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "。”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "  (老年痴呆的疾风法师）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0356",
+      "type": "paragraph",
+      "text": "\"THE!!!SHADOWS!!!\"(The Shadows）",
+      "spans": [
+        {
+          "text": "\"THE!!!SHADOWS!!!\"(The Shadows）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0357",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0358",
+      "type": "heading",
+      "text": "西幻术",
+      "spans": [
+        {
+          "text": "西幻术"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0359",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "73d266c3eed1c0ea297d87fc2c0c70a897d6ddf785de0e1dd8d9104e27dafa2f.png",
+          "alt": "descript",
+          "part": "word/media/image19.png"
+        }
+      ]
+    },
+    {
+      "id": "p0360",
+      "type": "paragraph",
+      "text": "   作者：凌霜雪猫",
+      "spans": [
+        {
+          "text": "   作者："
+        },
+        {
+          "text": "凌霜雪猫"
+        }
+      ]
+    },
+    {
+      "id": "p0361",
+      "type": "paragraph",
+      "text": "“油画风的厚涂角色，场景上很偏西幻，角色为伪厚涂风格",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "油画风的厚涂角色，场景上很偏西幻，角色为伪厚涂风格",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0362",
+      "type": "paragraph",
+      "text": "出人不稳定，主要是这风景也太好了吧，可以根据《标准三段术式及绚丽术入门》一书讲解的权重规律，对人物和背景的权重进行调整。”",
+      "spans": [
+        {
+          "text": "出人不稳定，主要是这风景也太好了吧，可以根据《标准三段术式及绚丽术入门》一书讲解的权重规律，对人物和背景的权重进行调整。”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0363",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0364",
+      "type": "paragraph",
+      "text": "(extremely detailed CG unity 8k wallpaper,masterpiece, best quality, ultra-detailed),(best illumination, best shadow, an extremely delicate and beautiful), classic, (impasto,photorealistic, painting, realistic, sketch,portrait),\ncinematic lighting, dynamic angle, floating, finely detail,\n(bloom), (shine), glinting stars,(1girl:1.75),(loli),((an extremely delicate and beautiful girl)),((extremely detailed cute anime face)),(((extremely detailed body))),(bare shoulder),small breast,((sideboob)),Iridescence and rainbow sailor dress,(detailed wet clothes),(silk shawl:1,5),bikini(Iridescence and rainbow eyes),big top sleeves,frills,floating hair,\nMist encircles the mountains,dawn, (The castle stands out against the sky), Flowery meadow, feather, nature, (sunlight), river, forest",
+      "spans": [
+        {
+          "text": "(extremely detailed CG unity 8k wallpaper,masterpiece, best quality, ultra-detailed),(best illumination, best shadow, an extremely delicate and beautiful), classic, (impasto,photorealistic, painting, realistic, sketch,portrait),"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "cinematic lighting, dynamic angle, floating, finely detail,"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "(bloom), (shine), glinting stars,(1girl:1.75),(loli),((an extremely delicate and beautiful girl)),((extremely detailed cute anime face)),(((extremely detailed body))),(bare shoulder),small breast,((sideboob)),Iridescence and rainbow sailor dress,(detailed wet clothes),(silk shawl:1,5),bikini(Iridescence and rainbow eyes),big top sleeves,frills,floating hair,"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "Mist encircles the mountains,dawn, (The castle stands out against the sky), Flowery meadow, feather, nature, (sunlight), river, forest"
+        }
+      ]
+    },
+    {
+      "id": "p0365",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0366",
+      "type": "paragraph",
+      "text": "Inverted mountain, low-quality,low-quality illustration, low-quality background, lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry,Missing limbs,three arms, bad feet,text font ui,signature,blurry,text font ui,malformed hands,long neck,limb,Sleeveles,bad anatomy disfigured malformed mutated,(mutated hands and fingers :1.5).(long body :1.3),(mutation ,poorly drawn :1.2), bad anatomy, disfigured, malformed, mutated,multiple breasts,futa,yaoi,three legs",
+      "spans": [
+        {
+          "text": "Inverted mountain, low-quality,low-quality illustration, low-quality background, lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry,Missing limbs,three arms, bad feet,text font ui,signature,blurry,text font ui,malformed hands,long neck,limb,Sleeveles,bad anatomy disfigured malformed mutated,(mutated hands and fingers :1.5).(long body :1.3),(mutation ,poorly drawn :1.2), bad anatomy, disfigured, malformed, mutated,multiple breasts,futa,yaoi,three legs"
+        }
+      ]
+    },
+    {
+      "id": "p0367",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0368",
+      "type": "paragraph",
+      "text": "Euler a, CFG：7, step：30",
+      "spans": [
+        {
+          "text": "E"
+        },
+        {
+          "text": "uler a, C"
+        },
+        {
+          "text": "FG：7, step：30"
+        }
+      ]
+    },
+    {
+      "id": "p0369",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0370",
+      "type": "paragraph",
+      "text": "“风景很好看！”（antwominy）",
+      "spans": [
+        {
+          "text": "“风景很好看！”（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0371",
+      "type": "paragraph",
+      "text": "“风景是一个十分具有发掘潜力的元素，希望可以有更多人可以发掘这个有潜力 的系列。”  (老年痴呆的疾风法师）",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "风景是一个十分具有发掘潜力的元素，希望可以有更多人可以发掘这个有潜力 的系列",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "。”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "  (老年痴呆的疾风法师）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0372",
+      "type": "paragraph",
+      "text": "“好诶！又一个风景大师！”（半生为夏甗麦至冬）",
+      "spans": [
+        {
+          "text": "“好诶！又一个风景大师",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "！",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "半生为夏甗麦至冬",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0373",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0374",
+      "type": "heading",
+      "text": "星语术",
+      "spans": [
+        {
+          "text": "星语术"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0375",
+      "type": "paragraph",
+      "text": "   ",
+      "spans": [
+        {
+          "text": "   "
+        },
+        {
+          "image": "72a4863d283132b2f6cb816219b5c56d0229ac1dcd35d25aed51a4b6c40eaf6c.png",
+          "alt": "descript",
+          "part": "word/media/image20.png"
+        }
+      ]
+    },
+    {
+      "id": "p0376",
+      "type": "paragraph",
+      "text": "   作者：橘貓001（QQ：2845651288 ）",
+      "spans": [
+        {
+          "text": "   作者：橘貓001（QQ：2845651288 ）"
+        }
+      ]
+    },
+    {
+      "id": "p0377",
+      "type": "paragraph",
+      "text": "“感謝 steelplate 大佬教我的一些基礎tag! ”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "感謝",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "steelplate",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": " ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "大佬教我的一些基礎tag! ”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0378",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0379",
+      "type": "paragraph",
+      "text": "((masterpiece)), ((best quality)), ((illustration)), extremely detailed,style girl, long shot, small breast,light grey very_long_hair, scifi hair ornaments, beautiful detailed deep eyes, beautiful detailed sky, beautifuldetailed water, cinematic lighting, dramatic angle, (very long sleeves), frills, formal, close to viewer, (an extremely delicate and beautiful),best quality,highres,official art,extremely detailed CG unity 8k wallpaper,  ((starry sky)), star river,array stars, Holy, noble, ((oil painting)) , ((wallpaper 8k CG)), (realistic), Concept Art, vary blue and red and orange and pink hard light, intricate light, dynamic hair, haircut, dynamic fuzziness, beautiful and aesthetic, intricate light, manga and anime",
+      "spans": [
+        {
+          "text": "((masterpiece)), ((best quality)), ((illustration)), extremely detailed,style girl, long shot, small breast,light grey very_long_hair, scifi hair ornaments, beautiful detailed deep eyes, beautiful detailed sky, beautifuldetailed water, cinematic lighting, dramatic angle, (very long sleeves), frills, formal, close to viewer, (an extremely delicate and beautiful),best quality,highres,official art,extremely detailed CG unity 8k wallpaper,  ((starry sky)), star river,array stars, Holy, noble, ((oil painting)) , ((wallpaper 8k CG)), (realistic), Concept Art, vary blue and red and orange and pink hard light, intricate light, dynamic hair, haircut, dynamic fuzziness, beautiful and aesthetic, intricate light, manga and anime"
+        }
+      ]
+    },
+    {
+      "id": "p0380",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0381",
+      "type": "paragraph",
+      "text": "nsfw, owres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry,missing fingers,bad hands,missing arms, long neck, Humpbacked",
+      "spans": [
+        {
+          "text": "nsfw, owres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry,missing fingers,bad hands,missing arms, long neck, Humpbacked"
+        }
+      ]
+    },
+    {
+      "id": "p0382",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0383",
+      "type": "paragraph",
+      "text": "Steps: 50, Sampler: Euler a, CFG: 5-16, Clip skip: 2",
+      "spans": [
+        {
+          "text": "Steps: 50, Sampler: Euler a, CFG: 5-16, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0384",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0385",
+      "type": "paragraph",
+      "text": "“感谢群友的进化！”（antwominy）",
+      "spans": [
+        {
+          "text": "“感谢群友的进化！”（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0386",
+      "type": "paragraph",
+      "text": "“我不认识什么 SteelPlate（心虚）”（板）",
+      "spans": [
+        {
+          "text": "“我不认识什么 SteelPlate（心虚）”（板）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0387",
+      "type": "paragraph",
+      "text": "“SteelPlate就是逊啦。”  (老年痴呆的疾风法师）",
+      "spans": [
+        {
+          "text": "“SteelPlate就是逊啦。”  ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "(老年痴呆的疾风法师）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0388",
+      "type": "paragraph",
+      "text": "“+1”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“+1”（",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "今宵鳩鳴",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0389",
+      "type": "paragraph",
+      "text": "  ",
+      "spans": [
+        {
+          "text": "  "
+        }
+      ]
+    },
+    {
+      "id": "p0390",
+      "type": "heading",
+      "text": "金石法",
+      "spans": [
+        {
+          "text": "金石法"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0391",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "ea285614355fbb631b7979503d20a061d8f6a5329684ce11b24ed5d8f8ef5a0a.png",
+          "alt": "descript",
+          "part": "word/media/image21.png"
+        }
+      ]
+    },
+    {
+      "id": "p0392",
+      "type": "paragraph",
+      "text": "作者：明月珰（QQ：1816153515）",
+      "spans": [
+        {
+          "text": "作者：明月珰（QQ：1816153515）"
+        }
+      ]
+    },
+    {
+      "id": "p0393",
+      "type": "paragraph",
+      "text": "“华丽丽的法术融合了金属与宝石的绚烂。此法术可以生成背景可以生成人物。需要手动调整Tag，数目可能有点小多，各位魔法学徒可以截取部分使用。”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "华丽丽的法术融合了金属与宝石的绚烂。此法术可以生成背景可以生成人物。",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "需要手动调整Tag，数目可能有点小多，各位魔法学徒可以截取部分使用。",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0394",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0395",
+      "type": "paragraph",
+      "text": "Hide hands,(Magic circle),Principal,((Gem)),elegant,(holy),extremely detailed 8k wallpaper,(painting),(((ink))),(depth of field),((best quality)),((masterpiece)),(highres),(((ink))),(illustration),cinematic lighting,((ultra detailed)),(watercolor),detailed shadow,(((1girl))),(detailed flooding feet),(((((long top sleeves past fingers))))),((motion)),beautiful detailed fullbody,(leg up),(((sapphire frills))),(((yokozuwari in the golden cage))),gold cage,(birdcage),{{{very long dress cover feet}}},(translucent fluttering dress with lace},{{detailed skin}},(((long Bright wavy hair))),Juliet_sleeve,(((hands hide in puffy sleeves))),((bare shoulders)),flat_chst,((Crystal shoes)),((((arms behind back)))),(((extremely detailed cute anime face))),Jewelry decoration,((expressionless)),(Iridescent Gem Headwear),(Beautiful detailed gemological eyes),((melting silver and gold)),looking_at_viewer,{detailed bare foot},Obsidian bracelet,,gold arm ring,(Precious refraction),{splash},{{optical phenomena}},detailed glow,(lightroom),(shine),chains,reflective,Gemological ornaments,Cosmic background of nebula,((silver thorns)),(huge golden clock core above),gear,falling petals,Window pane,beautiful water,Colored crystal,mirror,Silver frame,canopy,detailed Diamonds,(Columnar crystal),(Columnar crystal),Latin Cross Budded,(Sputtered broken glass from inside to outside),(flow),dark",
+      "spans": [
+        {
+          "text": "Hide hands,(Magic circle),Principal,((Gem)),elegant,(holy),extremely detailed 8k wallpaper,(painting),(((ink))),(depth of field),((best quality)),((masterpiece)),(highres),(((ink))),(illustration),cinematic lighting,((ultra detailed)),(watercolor),detailed shadow,(((1girl))),(detailed flooding feet),(((((long top sleeves past fingers))))),((motion)),beautiful detailed fullbody,(leg up),(((sapphire frills))),(((yokozuwari in the golden cage))),gold cage,(birdcage),{{{very long dress cover feet}}},(translucent fluttering dress with lace},{{detailed skin}},(((long Bright wavy hair))),Juliet_sleeve,(((hands hide in puffy sleeves))),((bare shoulders)),flat_chst,((Crystal shoes)),((((arms behind back)))),(((extremely detailed cute anime face))),Jewelry decoration,((expressionless)),(Iridescent Gem Headwear),(Beautiful detailed gemological eyes),((melting silver and gold)),looking_at_viewer,{detailed bare foot},Obsidian bracelet,,gold arm ring,(Precious refraction),{splash},{{optical phenomena}},detailed glow,(lightroom),(shine),chains,reflective,Gemological ornaments,Cosmic background of nebula,((silver thorns)),(huge golden clock core above),gear,falling petals,Window pane,beautiful water,Colored crystal,mirror,Silver frame,canopy,detailed Diamonds,(Columnar crystal),(Columnar crystal),Latin Cross Budded,(Sputtered broken glass from inside to outside),(flow),dark"
+        }
+      ]
+    },
+    {
+      "id": "p0396",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0397",
+      "type": "paragraph",
+      "text": "lowres,highres，worst quality,low quality,normal quality,artbook，game_cg，duplicate,grossproportions,deformed,out of frame,60s,70s,80s,90s,00s，ugly,morbid,mutation,death，kaijuu,mutation,no hunmans.monster girl,arthropod girl,arthropod limbs,tentacles,blood,size difference,sketch,blurry,blurry face,blurry background,blurry foreground,disfigured,extra,extra_arms,extra_ears,extra_breasts,extra_legs,extra_penises,extra_mouth,multiple_arms,multiple_legs,mutilated,tranny,trans,trannsexual,out of frame,poorly drawnhands,extra fingers,mutated hands，poorly drawn face，bad anatomy,bad proportions,\nextralimbs,more than 2 nipples,extra limbs,bad anatomy,malformed limbs,missing arms,miss finglegs,mutated hands,fused fingers,too many fingers,long neck,bad finglegs,cropped，bad feet,bad anatomy disfigured,malformed mutated,missing limb,malformed hands",
+      "spans": [
+        {
+          "text": "lowres,highres，worst quality,low quality,normal quality,artbook，game_cg，duplicate,grossproportions,deformed,out of frame,60s,70s,80s,90s,00s，ugly,morbid,mutation,death，kaijuu,mutation,no hunmans.monster girl,arthropod girl,arthropod limbs,tentacles,blood,size difference,sketch,blurry,blurry face,blurry background,blurry foreground,disfigured,extra,extra_arms,extra_ears,extra_breasts,extra_legs,extra_penises,extra_mouth,multiple_arms,multiple_legs,mutilated,tranny,trans,trannsexual,out of frame,poorly drawnhands,extra fingers,mutated hands，poorly drawn face，bad anatomy,bad proportions,"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "extralimbs,more than 2 nipples,extra limbs,bad anatomy,malformed limbs,missing arms,miss finglegs,mutated hands,fused fingers,too many fingers,long neck,bad finglegs,cropped，bad feet,bad anatomy disfigured,malformed mutated,missing limb,malformed hands"
+        }
+      ]
+    },
+    {
+      "id": "p0398",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0399",
+      "type": "paragraph",
+      "text": "Step随意(但别太低) Cfg随意 DDIM",
+      "spans": [
+        {
+          "text": "Step随意(但别太低) Cfg随意 DDIM"
+        }
+      ]
+    },
+    {
+      "id": "p0400",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0401",
+      "type": "paragraph",
+      "text": "“华丽丽，闪亮亮，绚烂的美！”（antwominy）",
+      "spans": [
+        {
+          "text": "“华丽丽，闪亮亮，绚烂的美！”（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0402",
+      "type": "paragraph",
+      "text": "“竞技场耸立！罗马屹立不倒！”（今宵鳩鳴）",
+      "spans": [
+        {
+          "text": "“竞技场耸立！罗马屹立不倒！”（今宵鳩鳴）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0403",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0404",
+      "type": "heading",
+      "text": "飘花法",
+      "spans": [
+        {
+          "text": "飘花法"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0405",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "056d765f27bf48b8c7a58a182a8874645bf18f902ffc800e8d7c674c3be932e6.png",
+          "alt": "descript",
+          "part": "word/media/image22.png"
+        }
+      ]
+    },
+    {
+      "id": "p0406",
+      "type": "paragraph",
+      "text": "作者：低吟浅唱27",
+      "spans": [
+        {
+          "text": "作者：低吟浅唱27"
+        }
+      ]
+    },
+    {
+      "id": "p0407",
+      "type": "paragraph",
+      "text": "“只要不跑全身，怎么都好看 ”",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "只要不跑全身，怎么都好看 ”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0408",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0409",
+      "type": "paragraph",
+      "text": "((ink)),(water color),bloom effect,((best quality)),((world masterpiece)),((illustration)),(white_hair),(gold_eye),(((1girl))),(beautiful detailed girl),golden_eye,((extremely_detailed_eyes_and_face)),long_hair,detailed,detailed_beautiful_grassland_with_petal,flower,butterfly,necklace,smile,petal,(silver_bracelet),(((surrounded_by_heavy_floating_petal_flow)))",
+      "spans": [
+        {
+          "text": "((ink)),(water color),bloom effect,((best quality)),((world masterpiece)),((illustration)),(white_hair),(gold_eye),(((1girl))),(beautiful detailed girl),golden_eye,((extremely_detailed_eyes_and_face)),long_hair,detailed,detailed_beautiful_grassland_with_petal,flower,butterfly,necklace,smile,petal,(silver_bracelet),(((surrounded_by_heavy_floating_petal_flow)))"
+        }
+      ]
+    },
+    {
+      "id": "p0410",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0411",
+      "type": "paragraph",
+      "text": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts,signature, watermark, username, blurry, artist name,bad feet,nude,skeleton_girl",
+      "spans": [
+        {
+          "text": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts,signature, watermark, username, blurry, artist name,bad feet,nude,skeleton_girl"
+        }
+      ]
+    },
+    {
+      "id": "p0412",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0413",
+      "type": "paragraph",
+      "text": "Steps: 50, Sampler: Euler a, CFG scale: 4",
+      "spans": [
+        {
+          "text": "Steps: 50, Sampler: Euler a, CFG scale: 4"
+        }
+      ]
+    },
+    {
+      "id": "p0414",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0415",
+      "type": "paragraph",
+      "text": "“花很好看，画面挺有意境。”（antwominy）",
+      "spans": [
+        {
+          "text": "“花很好看，画面挺有意境。”（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0416",
+      "type": "paragraph",
+      "text": "“藏着花丛中真的太棒了，如果藏在其他东西中呢，比如钱币！”（雪）",
+      "spans": [
+        {
+          "text": "“藏着花丛中真的太棒了，如果藏在其他东西中呢，比如钱币！”（雪）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0417",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0418",
+      "type": "heading",
+      "text": "冰霜龙息",
+      "spans": [
+        {
+          "text": "冰霜龙息"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0419",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "7f5e28368a814c16d6bec59272897b07cf1df667135ff3c09542ef48a8c1dc6c.png",
+          "alt": "descript",
+          "part": "word/media/image23.png"
+        }
+      ]
+    },
+    {
+      "id": "p0420",
+      "type": "paragraph",
+      "text": "   作者：東雲",
+      "spans": [
+        {
+          "text": "   作者：東雲"
+        }
+      ]
+    },
+    {
+      "id": "p0421",
+      "type": "paragraph",
+      "text": "“不会有人不喜欢龙娘吧？不会有人不喜欢冰龙吧？那冰龙娘人见人爱没问题吧？",
+      "spans": [
+        {
+          "text": "“",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "不会有人不喜欢龙娘吧？不会有人不喜欢冰龙吧？那冰龙娘人见人爱没问题吧？",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0422",
+      "type": "paragraph",
+      "text": "这次提供了两个版本，第一个是基于“沉入星海”修改的高上限版，出图上限极其离谱，缺点是有时丢掉龙的元素（",
+      "spans": [
+        {
+          "text": "这次提供了两个版本，第一个是基于“沉入星海”修改的高上限版，出图上限极其离谱，缺点是有时丢掉龙的元素（",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0423",
+      "type": "paragraph",
+      "text": "所以我又（负）优化制作了稳定版，画风更立体细腻，稍微牺牲了一点上限但是换来了更稳定的画面元素构成和高得多的下限。",
+      "spans": [
+        {
+          "text": "所以我又（负）优化制作了稳定版，画风更立体细腻，稍微牺牲了一点上限但是换来了更稳定的画面元素构成和高得多的下限。",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0424",
+      "type": "paragraph",
+      "text": "PS.两个版本的良品率都很高",
+      "spans": [
+        {
+          "text": "PS.两个版本的良品率都很高",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0425",
+      "type": "paragraph",
+      "text": "还有可以自行修改稳定版的tag，删改元素后会破坏稳定性，但是有小概率抽到超级UR，可以当抽卡模拟器玩 ”",
+      "spans": [
+        {
+          "text": "还有可以自行修改稳定版的tag，删改元素后会破坏稳定性，但是有小概率抽到超级UR，可以当抽卡模拟器玩 ”",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0426",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0427",
+      "type": "paragraph",
+      "text": "上 限 版：((best quality)), ((masterpiece)), ((ultra-detailed)), (illustration), (detailed light), (an extremely delicate and beautiful), a girl, solo, (beautiful detailed eyes), blue dragon eyes, (((Vertical pupil))), two-tone hair:blue and white, shiny hair, colored inner hair, (blue Dragonwings), blue_hair ornament, ice adorns hair, [dragon horn], depth of field\n\n稳 定 版：((best quality)), ((masterpiece)), ((ultra-detailed)), extremely detailed CG, (illustration), ((detailed light)), (an extremely delicate and beautiful), a girl, solo, ((upper body,)), ((cute face)), expressionless, (beautiful detailed eyes), blue dragon eyes, (Vertical pupil:1.2), white hair, shiny hair, colored inner hair, (Dragonwings:1.4), [Armor_dress], blue wings, blue_hair ornament, ice adorns hair, [dragon horn], depth of field, [ice crystal], (snowflake), [loli], [[[[[Jokul]]]]]",
+      "spans": [
+        {
+          "text": "上 限 版：((best quality)), ((masterpiece)), ((ultra-detailed)), (illustration), (detailed light), (an extremely delicate and beautiful), a girl, solo, (beautiful detailed eyes), blue dragon eyes, (((Vertical pupil))), two-tone hair:blue and white, shiny hair, colored inner hair, (blue Dragonwings), blue_hair ornament, ice adorns hair, [dragon horn], depth of field"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "稳 定"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "版：((best quality)), ((masterpiece)), ((ultra-detailed)), extremely detailed CG, (illustration), ((detailed light)), (an extremely delicate and beautiful), a girl, solo, ((upper body,)), ((cute face)), expressionless, (beautiful detailed eyes), blue dragon eyes, (Vertical pupil:1.2), white hair, shiny hair, colored inner hair, (Dragonwings:1.4), [Armor_dress], blue wings, blue_hair ornament, ice adorns hair, [dragon horn], depth of field, [ice crystal], (snowflake), [loli], [[[[[Jokul]]]]]"
+        }
+      ]
+    },
+    {
+      "id": "p0428",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0429",
+      "type": "paragraph",
+      "text": "上 限 版：owres, bad anatomy, text, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, (blurry:1.1), missing arms, two girls\n\n稳 定 版：owres, bad anatomy, text, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, (blurry:1.1), missing arms, two girls, feather, ((simple background)), squinting",
+      "spans": [
+        {
+          "text": "上 限 版："
+        },
+        {
+          "text": "owres"
+        },
+        {
+          "text": ", bad anatomy, text, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, (blurry:1.1), missing arms, two girls"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "稳 定 版：owres, bad anatomy, text, error, extra digit, fewer digits, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, (blurry:1.1), missing arms, two girls, feather, ((simple background)), squinting"
+        }
+      ]
+    },
+    {
+      "id": "p0430",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0431",
+      "type": "paragraph",
+      "text": "上 限 版：Steps: 25, Sampler: DDIM, CFG scale: 5, Size: 1280x448, Model hash: e6e8e1fc, Clip skip: 2\n\n稳 定 版：Steps: 55, Sampler: Euler, CFG scale: 5, Size: 1024x640, Model hash: e6e8e1fc, Clip skip: 2",
+      "spans": [
+        {
+          "text": "上 限 版：Steps: 25, Sampler: DDIM, CFG scale: 5, Size: 1280x448, Model hash: e6e8e1fc, Clip skip: 2"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "稳 定 版：Steps: 55, Sampler: Euler, CFG scale: 5, Size: 1024x640, Model hash: e6e8e1fc, Clip skip: 2"
+        }
+      ]
+    },
+    {
+      "id": "p0432",
+      "type": "paragraph",
+      "text": "编者注：",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0433",
+      "type": "paragraph",
+      "text": "“冰霜龙娘！爱了爱了。”（antwominy）",
+      "spans": [
+        {
+          "text": "“冰霜龙娘！爱了爱了。”（antwominy）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0434",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0435",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0436",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0437",
+      "type": "paragraph",
+      "text": "\n",
+      "spans": [
+        {
+          "text": "\n"
+        }
+      ]
+    },
+    {
+      "id": "p0438",
+      "type": "heading",
+      "text": "第二卷预告：",
+      "spans": [
+        {
+          "text": "第二卷预告"
+        },
+        {
+          "text": "："
+        }
+      ],
+      "level": 1
+    },
+    {
+      "id": "p0439",
+      "type": "paragraph",
+      "text": "谢谢各位看第一点五卷啦！本卷的目标是对第一卷的衍生和扩展，现在我们策划组已经收到了很多很厉害的大佬投稿！所以请期待新的第二卷，对比于第一卷和第一点五卷是属于画风上的超进化！！！",
+      "spans": [
+        {
+          "text": "谢谢各位看第一点五卷啦！本卷的目标是对第一卷的衍生和扩展，现在我们策划组已经收到了很多很厉害的大佬投稿！所以请期待新的第二卷，对比于第一卷和第一点五卷是属于画风上的超进化！！！"
+        }
+      ]
+    },
+    {
+      "id": "p0440",
+      "type": "paragraph",
+      "text": "下面是目前第二卷收录的一些大佬的效果图，真的是太好看惹 (¯﹃¯) （麦子）",
+      "spans": [
+        {
+          "text": "下面是目前第二卷收录的一些大佬的效果图，真的是太好看惹 (¯﹃¯) （麦子）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0441",
+      "type": "paragraph",
+      "text": "某不愿透露姓名的钢板注：这种海报既视感是怎么回事（",
+      "spans": [
+        {
+          "text": "某不愿透露姓名的钢板注：这种海报既视感是怎么回事（",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0442",
+      "type": "paragraph",
+      "text": "某驾校校长注：做出来中二程度拉满的海报太棒啦！",
+      "spans": [
+        {
+          "text": "某驾校校长注：做出来中二程度拉满的海报太棒啦！",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0443",
+      "type": "paragraph",
+      "text": "某antwon注：中二感还能再强一点！",
+      "spans": [
+        {
+          "text": "某antwon注：中二感还能再强一点！",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0444",
+      "type": "paragraph",
+      "text": "某mahiru注：欸嘿",
+      "spans": [
+        {
+          "text": "某mahiru注：欸嘿",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0445",
+      "type": "paragraph",
+      "text": "老年痴呆的疾风法师注：话说真的还有必要在名字前加一个某吗？（生草海报）",
+      "spans": [
+        {
+          "text": "老年痴呆的疾风法师注：话说真的还有必要在名字前加一个某吗？（生草海报）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0446",
+      "type": "paragraph",
+      "text": "校长注：可是咱就叫某驾校校长欸！！！",
+      "spans": [
+        {
+          "text": "校长注：可是咱就叫某驾校校长欸！！！",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0447",
+      "type": "paragraph",
+      "text": "",
+      "spans": [
+        {
+          "image": "371ae230d0eae4be6631c197ee31b9a25b5587c20221cc1a0ec5d1f0172bba3b.png",
+          "alt": "descript",
+          "part": "word/media/image24.png"
+        }
+      ]
+    },
+    {
+      "id": "p0448",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0449",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0450",
+      "type": "heading",
+      "text": "投稿模板：",
+      "spans": [
+        {
+          "text": "投稿模板："
+        }
+      ],
+      "level": 1
+    },
+    {
+      "id": "p0451",
+      "type": "heading",
+      "text": "某魔法",
+      "spans": [
+        {
+          "text": "某魔法"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "p0452",
+      "type": "paragraph",
+      "text": "作者：          （联络方式）",
+      "spans": [
+        {
+          "text": "作者："
+        },
+        {
+          "text": "          （联络方式）"
+        }
+      ]
+    },
+    {
+      "id": "p0453",
+      "type": "paragraph",
+      "text": "“ ”（作者的话）",
+      "spans": [
+        {
+          "text": "“ ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "”",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "（作者的话",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "）",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0454",
+      "type": "paragraph",
+      "text": "正面tag：",
+      "spans": [
+        {
+          "text": "正面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0455",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0456",
+      "type": "paragraph",
+      "text": "反面tag：",
+      "spans": [
+        {
+          "text": "反面tag："
+        }
+      ]
+    },
+    {
+      "id": "p0457",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0458",
+      "type": "paragraph",
+      "text": "参数：",
+      "spans": [
+        {
+          "text": "参数："
+        }
+      ]
+    },
+    {
+      "id": "p0459",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0460",
+      "type": "paragraph",
+      "text": "编者注：\n    ",
+      "spans": [
+        {
+          "text": "编者注：",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "text": "    ",
+          "marks": [
+            "italic"
+          ]
+        }
+      ],
+      "editorNote": true
+    },
+    {
+      "id": "p0461",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0462",
+      "type": "paragraph",
+      "text": "法典投稿基础要求：",
+      "spans": [
+        {
+          "text": "法典",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "投稿",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "基础要求：",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0463",
+      "type": "paragraph",
+      "text": "1. 请在元素法典官方qq群内投稿，请各位赛博魔法师使用以上的模板编辑为word文档然后投稿至群内投稿文件夹。",
+      "spans": [
+        {
+          "text": "1. ",
+          "marks": [
+            "italic"
+          ]
+        },
+        {
+          "text": "请在元素法典官方qq群内投稿，请各位赛博魔法师使用以上的模板编辑为word文档然后投稿至群内投稿文件夹。",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0464",
+      "type": "paragraph",
+      "text": "2. 立意要新颖，避免同质化。新的画风/内容都是被欢迎的",
+      "spans": [
+        {
+          "text": "2. 立意要新颖，避免同质化。新的画风/内容都是被欢迎的",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0465",
+      "type": "paragraph",
+      "text": "3. 出图要稳定，至少50％的良品率，70％以上最佳",
+      "spans": [
+        {
+          "text": "3. 出图要稳定，至少50％的良品率，70％以上最佳",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0466",
+      "type": "paragraph",
+      "text": "4. 请避免使用作家和版权限定的tag",
+      "spans": [
+        {
+          "text": "4. 请避免使用作家和版权限定的tag",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0467",
+      "type": "paragraph",
+      "text": "5. Tag尽量精简，尽量不能出现超过300字的正面/负面tag，且无关tag尽量避免出现。",
+      "spans": [
+        {
+          "text": "5. Tag尽量精简，尽量不能出现超过300字的正面/负面tag，且无关tag尽量避免出现。",
+          "marks": [
+            "italic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p0468",
+      "type": "paragraph",
+      "text": "",
+      "spans": []
+    },
+    {
+      "id": "p0469",
+      "type": "paragraph",
+      "text": "关于第二卷的征稿活动已经结束。谢谢所有参与投稿的魔法师们！我们第二卷再见！",
+      "spans": [
+        {
+          "text": "关于第二卷的征稿活动已经结束。谢谢所有参与投稿的魔法师们！我们第二卷再见！",
+          "marks": [
+            "bold"
+          ]
+        }
+      ]
+    }
+  ],
+  "comments": [],
+  "runningText": {
+    "word/header1.xml": [
+      "元素法典 —— Novel AI 元素魔法全收录"
+    ],
+    "word/footer1.xml": [
+      "1"
+    ]
+  },
+  "media": {
+    "word/media/image3.png": {
+      "file": "28e04f28f4c7a045280cb99f398eaf243a7c72d2487f0113d9ff902676baf1dd.png",
+      "sha256": "28e04f28f4c7a045280cb99f398eaf243a7c72d2487f0113d9ff902676baf1dd",
+      "bytes": 502879
+    },
+    "word/media/image4.png": {
+      "file": "b149ed4e4c12272c214b689b35533c3f3297e9827503c02967e8d5e6218b2417.png",
+      "sha256": "b149ed4e4c12272c214b689b35533c3f3297e9827503c02967e8d5e6218b2417",
+      "bytes": 421620
+    },
+    "word/media/image5.png": {
+      "file": "561c08aa5f2298bd6307aebbaaef78056898c22c357a557ac378902445bf84cd.png",
+      "sha256": "561c08aa5f2298bd6307aebbaaef78056898c22c357a557ac378902445bf84cd",
+      "bytes": 407109
+    },
+    "word/media/image6.png": {
+      "file": "96c8c9b13d8944fc38258ab1ae4313e29e46500a9abf1a7fb5e0120870267382.png",
+      "sha256": "96c8c9b13d8944fc38258ab1ae4313e29e46500a9abf1a7fb5e0120870267382",
+      "bytes": 407663
+    },
+    "word/media/image7.png": {
+      "file": "1587e1738ffa852b34d8643dfb2c1cd5f0291228d2270b029b1371494bcea305.png",
+      "sha256": "1587e1738ffa852b34d8643dfb2c1cd5f0291228d2270b029b1371494bcea305",
+      "bytes": 356388
+    },
+    "word/media/image8.png": {
+      "file": "953cac1cb3423508146fe3baf723728e7ad69224a815f161993ff63662c0b4e9.png",
+      "sha256": "953cac1cb3423508146fe3baf723728e7ad69224a815f161993ff63662c0b4e9",
+      "bytes": 456394
+    },
+    "word/media/image9.png": {
+      "file": "b76f04a82b540878570faa77b659cad96a540074a73f7e45284db8f810d5b6af.png",
+      "sha256": "b76f04a82b540878570faa77b659cad96a540074a73f7e45284db8f810d5b6af",
+      "bytes": 1267472
+    },
+    "word/media/image10.png": {
+      "file": "3d9d701f526e0660aade21a80a2739019c015df2eaa4e5125f1512ed9ba72c96.png",
+      "sha256": "3d9d701f526e0660aade21a80a2739019c015df2eaa4e5125f1512ed9ba72c96",
+      "bytes": 338029
+    },
+    "word/media/image11.png": {
+      "file": "139fca608d30520bb135dccc693b44eed8e1de6e8451946f7567e32dbd813a60.png",
+      "sha256": "139fca608d30520bb135dccc693b44eed8e1de6e8451946f7567e32dbd813a60",
+      "bytes": 698743
+    },
+    "word/media/image12.png": {
+      "file": "8dc9060b65cfcd065db1eb07dc30e496183a79b17e60fa6606cdf07ba5633aaa.png",
+      "sha256": "8dc9060b65cfcd065db1eb07dc30e496183a79b17e60fa6606cdf07ba5633aaa",
+      "bytes": 1301118
+    },
+    "word/media/image13.png": {
+      "file": "b36b492015a2f867aefb079756c823ac8a55d7222f7b4d465b3383df8b2297bd.png",
+      "sha256": "b36b492015a2f867aefb079756c823ac8a55d7222f7b4d465b3383df8b2297bd",
+      "bytes": 323579
+    },
+    "word/media/image14.png": {
+      "file": "702ef80adce7e2f179d9044a3da46ba40ff8ef7872d7b1478820e28e3d596543.png",
+      "sha256": "702ef80adce7e2f179d9044a3da46ba40ff8ef7872d7b1478820e28e3d596543",
+      "bytes": 1085258
+    },
+    "word/media/image15.png": {
+      "file": "e67b5b9e896de40b2e365421bb59cc4b658b0dec7dbfd5c889ef9d98d210a695.png",
+      "sha256": "e67b5b9e896de40b2e365421bb59cc4b658b0dec7dbfd5c889ef9d98d210a695",
+      "bytes": 1723955
+    },
+    "word/media/image16.png": {
+      "file": "6b581349d40bce211bbafa155ae02abc0750710e2af397f42c46ba62c1f4f541.png",
+      "sha256": "6b581349d40bce211bbafa155ae02abc0750710e2af397f42c46ba62c1f4f541",
+      "bytes": 732706
+    },
+    "word/media/image17.png": {
+      "file": "d364719a79c766550b04118da1372cbb9af9672b36f3b70c7bfa4d70910f3a83.png",
+      "sha256": "d364719a79c766550b04118da1372cbb9af9672b36f3b70c7bfa4d70910f3a83",
+      "bytes": 443811
+    },
+    "word/media/image18.png": {
+      "file": "b06fceb39c5453fd54d2c92ec0786d07e00070f5c6311d5eec4035278e4a3779.png",
+      "sha256": "b06fceb39c5453fd54d2c92ec0786d07e00070f5c6311d5eec4035278e4a3779",
+      "bytes": 365445
+    },
+    "word/media/image19.png": {
+      "file": "73d266c3eed1c0ea297d87fc2c0c70a897d6ddf785de0e1dd8d9104e27dafa2f.png",
+      "sha256": "73d266c3eed1c0ea297d87fc2c0c70a897d6ddf785de0e1dd8d9104e27dafa2f",
+      "bytes": 348686
+    },
+    "word/media/image20.png": {
+      "file": "72a4863d283132b2f6cb816219b5c56d0229ac1dcd35d25aed51a4b6c40eaf6c.png",
+      "sha256": "72a4863d283132b2f6cb816219b5c56d0229ac1dcd35d25aed51a4b6c40eaf6c",
+      "bytes": 237893
+    },
+    "word/media/image21.png": {
+      "file": "ea285614355fbb631b7979503d20a061d8f6a5329684ce11b24ed5d8f8ef5a0a.png",
+      "sha256": "ea285614355fbb631b7979503d20a061d8f6a5329684ce11b24ed5d8f8ef5a0a",
+      "bytes": 884495
+    },
+    "word/media/image22.png": {
+      "file": "056d765f27bf48b8c7a58a182a8874645bf18f902ffc800e8d7c674c3be932e6.png",
+      "sha256": "056d765f27bf48b8c7a58a182a8874645bf18f902ffc800e8d7c674c3be932e6",
+      "bytes": 604918
+    },
+    "word/media/image23.png": {
+      "file": "7f5e28368a814c16d6bec59272897b07cf1df667135ff3c09542ef48a8c1dc6c.png",
+      "sha256": "7f5e28368a814c16d6bec59272897b07cf1df667135ff3c09542ef48a8c1dc6c",
+      "bytes": 342529
+    },
+    "word/media/image24.png": {
+      "file": "371ae230d0eae4be6631c197ee31b9a25b5587c20221cc1a0ec5d1f0172bba3b.png",
+      "sha256": "371ae230d0eae4be6631c197ee31b9a25b5587c20221cc1a0ec5d1f0172bba3b",
+      "bytes": 3215733
+    },
+    "word/media/image1.png": {
+      "file": "bb11248b192d567250c0ea3b8b7e9b3bb714dd84c9b3fcda97f91f2d64a6fade.png",
+      "sha256": "bb11248b192d567250c0ea3b8b7e9b3bb714dd84c9b3fcda97f91f2d64a6fade",
+      "bytes": 1362364
+    },
+    "word/media/image2.png": {
+      "file": "499be7fdd52cce7d2b5c1d0cb67c3270ecda8ab2dec7974bcfc19a3b2fbfbcef.png",
+      "sha256": "499be7fdd52cce7d2b5c1d0cb67c3270ecda8ab2dec7974bcfc19a3b2fbfbcef",
+      "bytes": 1694365
+    }
+  }
+}
