@@ -4,7 +4,7 @@
 
 ## 在 macOS、Linux 或 WSL 上打开
 
-需要 Git 和 Python 3.12 或更新版本。把四份 DOCX 用原文件名放入 `originals/`，或首次从一个目录接收副本。原件及生成内容均在 Git 排除名单内。以下命令在仓库根目录运行。
+需要 Git 和 Python 3.11 或更新版本。把四份 DOCX 用原文件名放入 `originals/`，或首次从一个目录接收副本。原件及生成内容均在 Git 排除名单内。以下命令在仓库根目录运行。
 
 ```sh
 python3 scripts/archive.py --source "/path/to/ysfd" --check

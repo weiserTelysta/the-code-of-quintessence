@@ -261,7 +261,8 @@ def volume_nav(edition):
                 if block["type"] == "heading":
                     label = escape(block["text"].strip())
                     entries.append(f'<li class="level-{block["level"]}"><a href="#{block["id"]}">{label}</a></li>')
-        options.append(f'<li><a href="volume-{volume}.html"{" aria-current=\"page\"" if current else ""}>{title}</a>'
+        active = ' aria-current="page"' if current else ""
+        options.append(f'<li><a href="volume-{volume}.html"{active}>{title}</a>'
                        + (f'<ol>{"".join(entries)}</ol>' if entries else "") + '</li>')
     return "<ol>" + "".join(options) + "</ol>"
 
