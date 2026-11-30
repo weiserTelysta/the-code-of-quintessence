@@ -10,7 +10,7 @@
 python3 scripts/archive.py --source "/path/to/ysfd" --check
 ```
 
-打开 `local/index.html`，可逐卷阅读、用浏览器查找正文，或从目录定位段落。无需服务器、JavaScript 或网络。生成的 `volume-*.json` 保留有序的文本、图片、批注及段号。原件和生成目录仅供本地校勘。换机时使用加密备份另行传输原件，用同一条命令对照清单。封面 PNG 是 Telysta 提供的索引用图，独立于原件。
+打开 `local/index.html`，可逐卷阅读、用浏览器查找正文，或从目录定位段落。无需服务器、JavaScript 或网络。生成的 `volume-*.json` 保留有序的文本、图片、批注及段号。原件和生成目录仅供本地校勘。换机时使用加密备份另行传输原件，用同一条命令对照清单。「星霞海」PNG 是 Telysta 提供的展示插画，独立于四卷原件。见 [视觉来源](docs/provenance.md#telysta-展示插画)。
 
 - [来源、传播和授权状态](docs/provenance.md)
 - [原件清单与 SHA-256](docs/originals.json)
