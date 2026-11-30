@@ -171,6 +171,8 @@ def extract(package, volume, title, name, path):
         record = {"id": block, "type": "paragraph", "text": text, "spans": spans}
         if level and level <= 6 and text.strip():
             record.update(type="heading", level=level)
+        if collect and text.lstrip().startswith(("编者注：", "编者注:")):
+            record["editorNote"] = True
         return record
 
     body = package_xml(package, "word/document.xml").find(W + "body")
@@ -204,6 +206,7 @@ def extract(package, volume, title, name, path):
                 "sha256": digest(path), "edition": "20221120",
                 "bodyBlocks": len(blocks), "headings": sum(b["type"] == "heading" for b in blocks),
                 "mediaMembers": len(media_files), "comments": len(comments),
+                "editorNoteMarkers": sum(block.get("editorNote", False) for block in blocks),
                 "stats": dict(failures)}
     return {"schema": 1, "source": manifest, "blocks": blocks, "comments": comments,
             "runningText": headers, "media": media_files}, media_bytes
@@ -267,9 +270,7 @@ def volume_nav(edition):
     return "<ol>" + "".join(options) + "</ol>"
 
 
-def volume_notes(comments):
-    if not comments:
-        return ""
+def volume_notes(comments, blocks):
     entries = []
     for note in comments:
         key = escape(note["id"], quote=True)
@@ -280,7 +281,19 @@ def volume_notes(comments):
         reply = f'<a href="#note-{escape(note["repliesTo"], quote=True)}">回复</a>' if note["repliesTo"] else ""
         entries.append(f'<section id="note-{key}"><h3>批注 {key} · {author}</h3><small>{date} {anchor} {reply}</small>'
                        + "".join(map(render_block, note["blocks"])) + "</section>")
-    return '<aside aria-label="原件批注"><details open><summary>原件批注</summary>' + "".join(entries) + "</details></aside>"
+    notes = ""
+    if entries:
+        notes = '<details open><summary>Word 批注</summary>' + "".join(entries) + "</details>"
+    chapter = "卷首"
+    markers = []
+    for block in blocks:
+        if block["type"] == "heading":
+            chapter = block["text"].strip()
+        if block.get("editorNote"):
+            markers.append(f'<li><a href="#{block["id"]}">{escape(chapter)} · {block["id"]}</a></li>')
+    if markers:
+        notes += '<details><summary>文内编者注</summary><ul>' + "".join(markers) + "</ul></details>"
+    return '<aside aria-label="原件批注">' + notes + "</aside>" if notes else ""
 
 
 def build(originals, out):
@@ -305,7 +318,7 @@ def build(originals, out):
         paragraphs = "\n".join(map(render_block, edition["blocks"]))
         (out / f"volume-{volume}.html").write_text(layout(
             source["title"], '<p class="edition">20221120 · 中文转录 · 段号与 DOCX 顺序对应</p>' + paragraphs,
-            volume_nav(edition), volume_notes(edition["comments"])), encoding="utf-8")
+            volume_nav(edition), volume_notes(edition["comments"], edition["blocks"])), encoding="utf-8")
     links = "".join(f'<li><a href="volume-{v}.html">{title}</a></li>' for v, (title, _) in VOLUMES.items())
     (out / "index.html").write_text(layout("元素法典", "<p>四卷中文 DOCX 转录 · 本地校勘版</p><ul>" + links + "</ul>"), encoding="utf-8")
     copyfile(ROOT / "scripts/edition.css", out / "edition.css")

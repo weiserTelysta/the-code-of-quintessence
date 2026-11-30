@@ -10,6 +10,7 @@
     "headings": 62,
     "mediaMembers": 63,
     "comments": 58,
+    "editorNoteMarkers": 9,
     "stats": {
       "drawingsWithoutImageReference": 176
     }
@@ -25,6 +26,7 @@
     "headings": 28,
     "mediaMembers": 24,
     "comments": 34,
+    "editorNoteMarkers": 24,
     "stats": {
       "drawingsWithoutImageReference": 72
     }
@@ -40,6 +42,7 @@
     "headings": 75,
     "mediaMembers": 80,
     "comments": 0,
+    "editorNoteMarkers": 68,
     "stats": {
       "drawingsWithoutImageReference": 204
     }
@@ -55,6 +58,7 @@
     "headings": 48,
     "mediaMembers": 47,
     "comments": 0,
+    "editorNoteMarkers": 46,
     "stats": {
       "drawingsWithoutImageReference": 138
     }
